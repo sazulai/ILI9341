@@ -1,0 +1,173 @@
+{
+  "source": "vis.media-ice.musicradio.com",
+  "streams": [
+    {
+      "title": "Heart 80s",
+      "genre": "80s Pop",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/Heart80s"
+    },
+    {
+      "title": "Capital FM",
+      "genre": "Hit Music",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/Capital"
+    },
+    {
+      "title": "Capital FM",
+      "genre": "Hit Music",
+      "content_type": "audio/mpeg",
+      "url": "https://media-ice.musicradio.com/CapitalMP3"
+    },
+    {
+      "title": "Capital Dance",
+      "genre": "Dance",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/CapitalDance"
+    },
+    {
+      "title": "Capital XTRA",
+      "genre": "R&B",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/CapitalXTRA"
+    },
+    {
+      "title": "Capital Anthems",
+      "genre": "Hit Music",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/CapitalAnthems"
+    },
+    {
+      "title": "Heart UK",
+      "genre": "Pop/Rock",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/Heart"
+    },
+    {
+      "title": "Heart UK",
+      "genre": "Pop/Rock",
+      "content_type": "audio/mpeg",
+      "url": "https://media-ice.musicradio.com/HeartMP3"
+    },
+    {
+      "title": "Heart 70s",
+      "genre": "70s Pop",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/Heart70s"
+    },
+    {
+      "title": "Heart 90s",
+      "genre": "90s Pop",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/Heart90s"
+    },
+    {
+      "title": "Heart Dance",
+      "genre": "Dance",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/HeartDance"
+    },
+    {
+      "title": "Classic FM",
+      "genre": "Classical",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/ClassicFM"
+    },
+    {
+      "title": "Classic FM",
+      "genre": "Classical",
+      "content_type": "audio/mpeg",
+      "url": "https://media-ice.musicradio.com/ClassicFMMP3"
+    },
+    {
+      "title": "Classic FM Calm",
+      "genre": "Classical",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/ClassicFMCalm"
+    },
+    {
+      "title": "Classic FM Movies",
+      "genre": "Classical",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/ClassicFMMovies"
+    },
+    {
+      "title": "Smooth Radio",
+      "genre": "Soul",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/Smooth"
+    },
+    {
+      "title": "Smooth Radio",
+      "genre": "Soul",
+      "content_type": "audio/mpeg",
+      "url": "https://media-ice.musicradio.com/SmoothMP3"
+    },
+    {
+      "title": "Smooth Chill",
+      "genre": "Chill",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/SmoothChill"
+    },
+    {
+      "title": "Smooth Country",
+      "genre": "Country",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/SmoothCountry"
+    },
+    {
+      "title": "Radio X",
+      "genre": "Indie/Alternative",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/RadioX"
+    },
+    {
+      "title": "Radio X",
+      "genre": "Indie/Alternative",
+      "content_type": "audio/mpeg",
+      "url": "https://media-ice.musicradio.com/RadioXMP3"
+    },
+    {
+      "title": "Radio X Classic Rock",
+      "genre": "Classic Rock",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/RadioXClassicRock"
+    },
+    {
+      "title": "LBC London",
+      "genre": "Talk",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/LBCLondon"
+    },
+    {
+      "title": "LBC UK",
+      "genre": "Talk",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/LBCUK"
+    },
+    {
+      "title": "LBC News",
+      "genre": "News",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/LBCNewsUK"
+    },
+    {
+      "title": "Gold",
+      "genre": "Oldies",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/Gold"
+    },
+    {
+      "title": "Gold",
+      "genre": "Oldies",
+      "content_type": "audio/mpeg",
+      "url": "https://media-ice.musicradio.com/GoldMP3"
+    },
+    {
+      "title": "Big Top 40",
+      "genre": "Hit Music",
+      "content_type": "audio/aacp",
+      "url": "https://media-ice.musicradio.com/BigTop40"
+    }
+  ]
+}

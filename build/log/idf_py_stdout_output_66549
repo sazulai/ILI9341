@@ -1,0 +1,361 @@
+Command: /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.elf /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/bootloader.elf -m '/home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/sharon/esp/esp-idf/tools/idf.py'
+�с1: �ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Feb  2 2026 11:31:08[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (76) boot:  3 spiffs           Unknown data     01 82 00210000 001f0000[0m
+[0;32mI (82) boot: End of partition table[0m
+[0;32mI (86) esp_image: segment 0: paddr=00010020 vaddr=3c170020 size=69700h (431872) map[0m
+[0;32mI (169) esp_image: segment 1: paddr=00079728 vaddr=3fc9ef00 size=0573ch ( 22332) load[0m
+[0;32mI (174) esp_image: segment 2: paddr=0007ee6c vaddr=40374000 size=011ach (  4524) load[0m
+[0;32mI (175) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=160cfch (1445116) map[0m
+[0;32mI (435) esp_image: segment 4: paddr=001e0d24 vaddr=403751ac size=19c90h (105616) load[0m
+[0;32mI (458) esp_image: segment 5: paddr=001fa9bc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (469) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (469) boot: Disabling RNG early entropy source...[0m
+[0;32mI (480) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (480) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (480) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (482) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (486) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (491) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (495) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (500) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (504) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (509) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (514) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (519) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (523) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (527) esp_psram: Speed: 80MHz[0m
+[0;32mI (530) cpu_start: Multicore app[0m
+[0;32mI (965) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (974) cpu_start: Pro cpu start user code[0m
+[0;32mI (974) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (974) app_init: Application information:[0m
+[0;32mI (974) app_init: Project name:     internet_radio[0m
+[0;32mI (979) app_init: App version:      1[0m
+[0;32mI (982) app_init: Compile time:     Feb  2 2026 12:42:29[0m
+[0;32mI (987) app_init: ELF file SHA256:  07a450698...[0m
+[0;32mI (991) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (995) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (999) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1003) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1007) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1013) heap_init: At 3FCB8728 len 00030FE8 (195 KiB): RAM[0m
+[0;32mI (1018) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1024) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1029) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1035) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1042) spi_flash: detected chip: generic[0m
+[0;32mI (1045) spi_flash: flash io: dio[0m
+[0;32mI (1051) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1054) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1061) main_task: Started on CPU0[0m
+[0;32mI (1085) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1086) main_task: Calling app_main()[0m
+[0;32mI (1234) RADIO: Loaded 28 stations[0m
+[0;32mI (1236) ili9341: LCD panel create success, version: 1.2.0[0m
+[0;32mI (1358) LVGL: Starting LVGL task[0m
+[0;32mI (1364) RADIO: Encoder task started[0m
+[0;32mI (1364) RADIO: Encoder init complete[0m
+[0;32mI (1489) pp: pp rom version: e7ae62f[0m
+[0;32mI (1489) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1491) wifi:wifi driver task: 3fce0d8c, prio:23, stack:6656, core=0[0m
+[0;32mI (1506) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (1507) wifi:wifi certification version: v7.0[0m
+[0;32mI (1507) wifi:config NVS flash: enabled[0m
+[0;32mI (1507) wifi:config nano formatting: disabled[0m
+[0;32mI (1512) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1517) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1521) wifi:Init management short buffer num: 32[0m
+[0;32mI (1525) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1529) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1533) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1538) wifi:Init static rx buffer num: 4[0m
+[0;32mI (1541) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1546) wifi_init: rx ba win: 6[0m
+[0;32mI (1548) wifi_init: accept mbox: 6[0m
+[0;32mI (1551) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1555) wifi_init: udp mbox: 6[0m
+[0;32mI (1557) wifi_init: tcp mbox: 6[0m
+[0;32mI (1560) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1564) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1567) wifi_init: tcp mss: 1440[0m
+[0;32mI (1570) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1574) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1580) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1621) wifi:mode : sta (10:20:ba:44:4f:38)[0m
+[0;32mI (1622) wifi:enable tsf[0m
+[0;32mI (1625) wifi:Set ps type: 1, coexist: 0[0m
+
+[0;32mI (1634) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1635) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1639) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1646) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1690) wifi:connected with MDS, aid = 22, channel 1, BW20, bssid = a2:b5:3c:b8:51:16[0m
+[0;32mI (1691) wifi:security: WPA2-PSK, phy: bgn, rssi: -51[0m
+[0;32mI (1695) wifi:pm start, type: 1[0m
+
+[0;32mI (1695) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1703) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1722) wifi:<ba-add>idx:0 (ifx:0, a2:b5:3c:b8:51:16), tid:6, ssn:1, winSize:64[0m
+[0;32mI (1794) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1803) wifi:<ba-add>idx:1 (ifx:0, a2:b5:3c:b8:51:16), tid:7, ssn:1, winSize:64[0m
+[0;32mI (2728) esp_netif_handlers: sta ip: 192.168.1.249, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3134) RADIO: Volume set to 15 (Audio lib: 10)[0m
+[0;32mI (3135) RADIO: Initialization complete. Entering main loop.[0m
+[0;32mI (3135) main_task: Returned from app_main()[0m
+[0;32mI (6515) RADIO: Encoder event: DOWN[0m
+[0;32mI (6515) RADIO: Menu navigation: focus next[0m
+[0;32mI (7725) RADIO: Encoder event: PRESS[0m
+[0;32mI (7725) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (7726) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (7727) RADIO: main_menu_event_handler: Clicked on [Radio][0m
+[0;32mI (9369) RADIO: Encoder event: PRESS[0m
+[0;32mI (9369) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (9370) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (9371) RADIO: radio_list_event_handler: Clicked on [Heart 80s][0m
+[0;32mI (9437) wifi:<ba-del>idx:0, tid:6[0m
+[0;32mI (9439) wifi:<ba-add>idx:0 (ifx:0, a2:b5:3c:b8:51:16), tid:0, ssn:1, winSize:64[0m
+[0;32mI (12298) RADIO: Encoder event: UP[0m
+[0;32mI (12299) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (12300) RADIO: Volume set to 16 (Audio lib: 11)[0m
+[0;32mI (13538) RADIO: Encoder event: DOWN[0m
+[0;32mI (13538) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (13539) RADIO: Volume set to 15 (Audio lib: 10)[0m
+[0;32mI (13796) RADIO: Encoder event: DOWN[0m
+[0;32mI (13797) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (13798) RADIO: Volume set to 14 (Audio lib: 9)[0m
+[0;32mI (14008) RADIO: Encoder event: DOWN[0m
+[0;32mI (14009) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (14010) RADIO: Volume set to 13 (Audio lib: 9)[0m
+[0;32mI (14265) RADIO: Encoder event: DOWN[0m
+[0;32mI (14266) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (14267) RADIO: Volume set to 12 (Audio lib: 8)[0m
+[0;32mI (14583) RADIO: Encoder event: DOWN[0m
+[0;32mI (14584) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (14585) RADIO: Volume set to 11 (Audio lib: 7)[0m
+[0;32mI (15770) RADIO: Encoder event: DOWN[0m
+[0;32mI (15770) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (15772) RADIO: Volume set to 10 (Audio lib: 7)[0m
+[0;32mI (15975) RADIO: Encoder event: DOWN[0m
+[0;32mI (15975) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (15977) RADIO: Volume set to 9 (Audio lib: 6)[0m
+[0;32mI (16262) RADIO: Encoder event: DOWN[0m
+[0;32mI (16263) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (16264) RADIO: Volume set to 8 (Audio lib: 5)[0m
+[0;32mI (17265) RADIO: Encoder event: UP[0m
+[0;32mI (17265) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (17266) RADIO: Volume set to 9 (Audio lib: 6)[0m
+[0;32mI (17329) RADIO: Encoder event: UP[0m
+[0;32mI (17330) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (17331) RADIO: Volume set to 10 (Audio lib: 7)[0m
+[0;32mI (17422) RADIO: Encoder event: UP[0m
+[0;32mI (17422) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (17424) RADIO: Volume set to 11 (Audio lib: 7)[0m
+[0;32mI (17503) RADIO: Encoder event: UP[0m
+[0;32mI (17504) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (17505) RADIO: Volume set to 12 (Audio lib: 8)[0m
+[0;32mI (17817) RADIO: Encoder event: UP[0m
+[0;32mI (17818) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (17819) RADIO: Volume set to 13 (Audio lib: 9)[0m
+[0;32mI (17889) RADIO: Encoder event: UP[0m
+[0;32mI (17890) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (17891) RADIO: Volume set to 14 (Audio lib: 9)[0m
+[0;32mI (18036) RADIO: Encoder event: UP[0m
+[0;32mI (18036) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (18037) RADIO: Volume set to 15 (Audio lib: 10)[0m
+[0;32mI (18108) RADIO: Encoder event: UP[0m
+[0;32mI (18108) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (18110) RADIO: Volume set to 16 (Audio lib: 11)[0m
+[0;32mI (18204) RADIO: Encoder event: UP[0m
+[0;32mI (18204) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (18206) RADIO: Volume set to 17 (Audio lib: 11)[0m
+[0;32mI (18274) RADIO: Encoder event: UP[0m
+[0;32mI (18274) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (18275) RADIO: Volume set to 18 (Audio lib: 12)[0m
+[0;32mI (19139) RADIO: Encoder event: UP[0m
+[0;32mI (19139) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19140) RADIO: Volume set to 19 (Audio lib: 13)[0m
+[0;32mI (19200) RADIO: Encoder event: UP[0m
+[0;32mI (19201) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19202) RADIO: Volume set to 20 (Audio lib: 14)[0m
+[0;32mI (19383) RADIO: Encoder event: UP[0m
+[0;32mI (19383) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19384) RADIO: Volume set to 21 (Audio lib: 14)[0m
+[0;32mI (19477) RADIO: Encoder event: UP[0m
+[0;32mI (19478) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19479) RADIO: Volume set to 22 (Audio lib: 15)[0m
+[0;32mI (19628) RADIO: Encoder event: UP[0m
+[0;32mI (19629) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19630) RADIO: Volume set to 23 (Audio lib: 16)[0m
+[0;32mI (19737) RADIO: Encoder event: UP[0m
+[0;32mI (19737) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19739) RADIO: Volume set to 24 (Audio lib: 16)[0m
+[0;32mI (19836) RADIO: Encoder event: UP[0m
+[0;32mI (19836) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19838) RADIO: Volume set to 25 (Audio lib: 17)[0m
+[0;32mI (19945) RADIO: Encoder event: UP[0m
+[0;32mI (19945) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (19946) RADIO: Volume set to 26 (Audio lib: 18)[0m
+[0;32mI (20067) RADIO: Encoder event: UP[0m
+[0;32mI (20068) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (20069) RADIO: Volume set to 27 (Audio lib: 18)[0m
+[0;32mI (20175) RADIO: Encoder event: UP[0m
+[0;32mI (20175) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (20176) RADIO: Volume set to 28 (Audio lib: 19)[0m
+[0;32mI (20991) RADIO: Encoder event: UP[0m
+[0;32mI (20992) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (20993) RADIO: Volume set to 29 (Audio lib: 20)[0m
+[0;32mI (21123) RADIO: Encoder event: UP[0m
+[0;32mI (21124) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (21125) RADIO: Volume set to 30 (Audio lib: 21)[0m
+[0;32mI (21251) RADIO: Encoder event: UP[0m
+[0;32mI (21251) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (21252) RADIO: Volume set to 30 (Audio lib: 21)[0m
+[0;32mI (21326) RADIO: Encoder event: UP[0m
+[0;32mI (21327) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (21328) RADIO: Volume set to 30 (Audio lib: 21)[0m
+[0;32mI (21400) RADIO: Encoder event: UP[0m
+[0;32mI (21401) RADIO: Now playing: UP event - volume up[0m
+[0;32mI (21402) RADIO: Volume set to 30 (Audio lib: 21)[0m
+[0;32mI (22323) RADIO: Encoder event: DOWN[0m
+[0;32mI (22324) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22325) RADIO: Volume set to 29 (Audio lib: 20)[0m
+[0;32mI (22427) RADIO: Encoder event: DOWN[0m
+[0;32mI (22427) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22429) RADIO: Volume set to 28 (Audio lib: 19)[0m
+[0;32mI (22519) RADIO: Encoder event: DOWN[0m
+[0;32mI (22520) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22521) RADIO: Volume set to 27 (Audio lib: 18)[0m
+[0;32mI (22618) RADIO: Encoder event: DOWN[0m
+[0;32mI (22619) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22620) RADIO: Volume set to 26 (Audio lib: 18)[0m
+[0;32mI (22730) RADIO: Encoder event: DOWN[0m
+[0;32mI (22730) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22731) RADIO: Volume set to 25 (Audio lib: 17)[0m
+[0;32mI (22827) RADIO: Encoder event: DOWN[0m
+[0;32mI (22827) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22828) RADIO: Volume set to 24 (Audio lib: 16)[0m
+[0;32mI (22902) RADIO: Encoder event: DOWN[0m
+[0;32mI (22903) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22904) RADIO: Volume set to 23 (Audio lib: 16)[0m
+[0;32mI (22987) RADIO: Encoder event: DOWN[0m
+[0;32mI (22987) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (22988) RADIO: Volume set to 22 (Audio lib: 15)[0m
+[0;32mI (23088) RADIO: Encoder event: DOWN[0m
+[0;32mI (23089) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (23090) RADIO: Volume set to 21 (Audio lib: 14)[0m
+[0;32mI (23374) RADIO: Encoder event: DOWN[0m
+[0;32mI (23375) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (23376) RADIO: Volume set to 20 (Audio lib: 14)[0m
+[0;32mI (23467) RADIO: Encoder event: DOWN[0m
+[0;32mI (23468) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (23469) RADIO: Volume set to 19 (Audio lib: 13)[0m
+[0;32mI (23574) RADIO: Encoder event: DOWN[0m
+[0;32mI (23575) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (23576) RADIO: Volume set to 18 (Audio lib: 12)[0m
+[0;32mI (23661) RADIO: Encoder event: DOWN[0m
+[0;32mI (23662) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (23662) RADIO: Volume set to 17 (Audio lib: 11)[0m
+[0;32mI (24409) RADIO: Encoder event: DOWN[0m
+[0;32mI (24409) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (24411) RADIO: Volume set to 16 (Audio lib: 11)[0m
+[0;32mI (24467) RADIO: Encoder event: DOWN[0m
+[0;32mI (24468) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (24469) RADIO: Volume set to 15 (Audio lib: 10)[0m
+[0;32mI (24657) RADIO: Encoder event: DOWN[0m
+[0;32mI (24657) RADIO: Now playing: DOWN event - volume down[0m
+[0;32mI (24659) RADIO: Volume set to 14 (Audio lib: 9)[0m
+[0;32mI (25797) RADIO: Encoder event: PRESS[0m
+[0;32mI (25797) RADIO: Now playing: PRESS event -> stop and return to main menu[0m
+[0;32mI (27720) RADIO: Encoder event: DOWN[0m
+[0;32mI (27721) RADIO: Menu navigation: focus next[0m
+[0;32mI (28704) RADIO: Encoder event: UP[0m
+[0;32mI (28705) RADIO: Menu navigation: focus prev[0m
+[0;32mI (28759) RADIO: Encoder event: UP[0m
+[0;32mI (28760) RADIO: Menu navigation: focus prev[0m
+[0;32mI (28841) RADIO: Encoder event: UP[0m
+[0;32mI (28841) RADIO: Menu navigation: focus prev[0m
+[0;32mI (29247) RADIO: Encoder event: DOWN[0m
+[0;32mI (29247) RADIO: Menu navigation: focus next[0m
+[0;32mI (29898) RADIO: Encoder event: PRESS[0m
+[0;32mI (29898) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (29898) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (29900) RADIO: main_menu_event_handler: Clicked on [Control][0m
+[0;32mI (30624) RADIO: Encoder event: PRESS[0m
+[0;32mI (30625) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (30625) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (30626) RADIO: control_menu_event_handler: Clicked on [Volume][0m
+[0;32mI (31645) RADIO: Encoder event: DOWN[0m
+[0;32mI (31645) RADIO: Volume screen: DOWN event[0m
+[0;32mI (31646) RADIO: Volume set to 13 (Audio lib: 9)[0m
+[0;32mI (31860) RADIO: Encoder event: DOWN[0m
+[0;32mI (31861) RADIO: Volume screen: DOWN event[0m
+[0;32mI (31862) RADIO: Volume set to 12 (Audio lib: 8)[0m
+[0;32mI (32115) RADIO: Encoder event: DOWN[0m
+[0;32mI (32115) RADIO: Volume screen: DOWN event[0m
+[0;32mI (32116) RADIO: Volume set to 11 (Audio lib: 7)[0m
+[0;32mI (32255) RADIO: Encoder event: DOWN[0m
+[0;32mI (32255) RADIO: Volume screen: DOWN event[0m
+[0;32mI (32256) RADIO: Volume set to 10 (Audio lib: 7)[0m
+[0;32mI (32430) RADIO: Encoder event: DOWN[0m
+[0;32mI (32430) RADIO: Volume screen: DOWN event[0m
+[0;32mI (32431) RADIO: Volume set to 9 (Audio lib: 6)[0m
+[0;32mI (32595) RADIO: Encoder event: DOWN[0m
+[0;32mI (32595) RADIO: Volume screen: DOWN event[0m
+[0;32mI (32596) RADIO: Volume set to 8 (Audio lib: 5)[0m
+[0;32mI (33197) RADIO: Encoder event: PRESS[0m
+[0;32mI (33197) RADIO: Volume screen: PRESS event -> returning to control menu[0m
+[0;32mI (33908) RADIO: Encoder event: UP[0m
+[0;32mI (33908) RADIO: Menu navigation: focus prev[0m
+[0;32mI (34448) RADIO: Encoder event: PRESS[0m
+[0;32mI (34449) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (34449) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (34450) RADIO: control_menu_event_handler: Clicked on [Back][0m
+[0;32mI (35012) RADIO: Encoder event: UP[0m
+[0;32mI (35013) RADIO: Menu navigation: focus prev[0m
+[0;32mI (35108) RADIO: Encoder event: UP[0m
+[0;32mI (35108) RADIO: Menu navigation: focus prev[0m
+[0;32mI (35695) RADIO: Encoder event: DOWN[0m
+[0;32mI (35696) RADIO: Menu navigation: focus next[0m
+[0;32mI (36160) RADIO: Encoder event: PRESS[0m
+[0;32mI (36160) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (36161) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (36162) RADIO: main_menu_event_handler: Clicked on [Settings][0m
+[0;32mI (36855) RADIO: Encoder event: DOWN[0m
+[0;32mI (36856) RADIO: Menu navigation: focus next[0m
+[0;32mI (37418) RADIO: Encoder event: UP[0m
+[0;32mI (37418) RADIO: Menu navigation: focus prev[0m
+[0;32mI (37757) RADIO: Encoder event: DOWN[0m
+[0;32mI (37758) RADIO: Menu navigation: focus next[0m
+[0;32mI (39505) RADIO: Encoder event: UP[0m
+[0;32mI (39506) RADIO: Menu navigation: focus prev[0m
+[0;32mI (40494) RADIO: Encoder event: PRESS[0m
+[0;32mI (40494) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (40495) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (40496) RADIO: settings_menu_event_handler: Clicked on [SSID: ][0m
+[0;32mI (44158) RADIO: Encoder event: PRESS[0m
+[0;32mI (44220) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (44220) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (44220) RADIO: wifi_list_event_handler: Clicked on [MDS][0m
+[0;32mI (44223) RADIO: Selected WiFi: MDS. (Password entry not implemented)[0m

@@ -1,0 +1,145 @@
+Command: /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.elf /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/bootloader.elf -m '/home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/sharon/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Feb  1 2026 23:48:36[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (76) boot:  3 spiffs           Unknown data     01 82 00210000 001f0000[0m
+[0;32mI (82) boot: End of partition table[0m
+[0;32mI (85) esp_image: segment 0: paddr=00010020 vaddr=3c0f0020 size=43958h (276824) map[0m
+[0;32mI (142) esp_image: segment 1: paddr=00053980 vaddr=3fc9f300 size=05580h ( 21888) load[0m
+[0;32mI (146) esp_image: segment 2: paddr=00058f08 vaddr=40374000 size=07110h ( 28944) load[0m
+[0;32mI (153) esp_image: segment 3: paddr=00060020 vaddr=42000020 size=e39c8h (932296) map[0m
+[0;32mI (318) esp_image: segment 4: paddr=001439f0 vaddr=4037b110 size=14168h ( 82280) load[0m
+[0;32mI (336) esp_image: segment 5: paddr=00157b60 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (347) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (347) boot: Disabling RNG early entropy source...[0m
+[0;32mI (357) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (357) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (357) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (359) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (364) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (368) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (372) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (377) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (382) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (386) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (392) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (397) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (400) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (404) esp_psram: Speed: 80MHz[0m
+[0;32mI (407) cpu_start: Multicore app[0m
+[0;32mI (843) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (851) cpu_start: Pro cpu start user code[0m
+[0;32mI (851) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (852) app_init: Application information:[0m
+[0;32mI (852) app_init: Project name:     internet_radio[0m
+[0;32mI (856) app_init: App version:      1[0m
+[0;32mI (859) app_init: Compile time:     Feb  2 2026 09:36:48[0m
+[0;32mI (864) app_init: ELF file SHA256:  db990dce2...[0m
+[0;32mI (869) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (873) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (876) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (880) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (884) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (891) heap_init: At 3FCB5BF8 len 00033B18 (206 KiB): RAM[0m
+[0;32mI (896) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (901) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (906) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (912) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (919) spi_flash: detected chip: generic[0m
+[0;32mI (922) spi_flash: flash io: dio[0m
+[0;33mW (925) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (937) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (943) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (950) main_task: Started on CPU0[0m
+[0;32mI (970) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (970) main_task: Calling app_main()[0m
+[0;32mI (970) RADIO: Starting Internet Radio[0m
+[0;32mI (1000) RADIO: Initializing display with LVGL[0m
+[0;32mI (1000) ili9341: LCD panel create success, version: 1.2.0[0m
+[0;32mI (1120) LVGL: Starting LVGL task[0m
+[0;32mI (1120) RADIO: Display initialized with LVGL[0m
+[0;32mI (1130) RADIO: Initializing SPIFFS[0m
+[0;32mI (1250) RADIO: SPIFFS: total=1860161, used=5020[0m
+[0;32mI (1250) pp: pp rom version: e7ae62f[0m
+[0;32mI (1250) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1260) wifi:wifi driver task: 3fcd32f0, prio:23, stack:6656, core=0[0m
+[0;32mI (1270) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (1270) wifi:wifi certification version: v7.0[0m
+[0;32mI (1270) wifi:config NVS flash: enabled[0m
+[0;32mI (1270) wifi:config nano formatting: disabled[0m
+[0;32mI (1280) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1280) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1280) wifi:Init management short buffer num: 32[0m
+[0;32mI (1290) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1290) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1300) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1300) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1310) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1310) wifi_init: rx ba win: 6[0m
+[0;32mI (1310) wifi_init: accept mbox: 6[0m
+[0;32mI (1320) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1320) wifi_init: udp mbox: 6[0m
+[0;32mI (1320) wifi_init: tcp mbox: 6[0m
+[0;32mI (1320) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1330) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1330) wifi_init: tcp mss: 1440[0m
+[0;32mI (1330) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1340) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1340) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1390) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1410) wifi:mode : sta (10:20:ba:44:4f:38)[0m
+[0;32mI (1410) wifi:enable tsf[0m
+[0;32mI (1410) RADIO: WiFi init complete, connecting to MDS[0m
+[0;32mI (1420) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1420) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1420) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1430) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1470) wifi:connected with MDS, aid = 13, channel 1, BW20, bssid = a2:b5:3c:b8:51:16[0m
+[0;32mI (1470) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (1470) wifi:pm start, type: 1[0m
+
+[0;32mI (1470) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1480) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1490) wifi:<ba-add>idx:0 (ifx:0, a2:b5:3c:b8:51:16), tid:6, ssn:1, winSize:64[0m
+[0;32mI (1520) wifi:<ba-add>idx:1 (ifx:0, a2:b5:3c:b8:51:16), tid:7, ssn:1, winSize:64[0m
+[0;32mI (1550) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2500) esp_netif_handlers: sta ip: 192.168.1.249, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2500) RADIO: Got IP: 192.168.1.249[0m
+[0;32mI (2500) RADIO: Connected to WiFi[0m
+[0;32mI (2510) RADIO: Skipped 22 non-MP3 streams (AAC not supported)[0m
+[0;32mI (2510) RADIO: Loaded 6 stations[0m
+[0;32mI (2510) RADIO: Web server started[0m
+[0;32mI (3510) RADIO: Initializing audio[0m
+[0;33mW (3510) i2s_common: dma frame num is out of dma buffer size, limited to 1023[0m
+[0;32mI (3510) RADIO: Audio initialized (I2S: BCK=7, WS=5, DO=6)[0m
+[0;32mI (3510) RADIO: Button initialized on GPIO 0[0m
+[0;32mI (3510) RADIO: Streaming: https://media-ice.musicradio.com/CapitalMP3[0m
+[0;32mI (3520) RADIO: Decode task started, waiting for buffer fill...[0m
+[0;32mI (3530) RADIO: Internet Radio initialized[0m
+[0;32mI (3530) wifi:<ba-del>idx:0, tid:6[0m
+[0;32mI (3530) main_task: Returned from app_main()[0m
+[0;32mI (3540) wifi:<ba-add>idx:0 (ifx:0, a2:b5:3c:b8:51:16), tid:0, ssn:1, winSize:64[0m
+[0;32mI (3960) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (5080) RADIO: Prebuffer complete, starting decode[0m
+[0;32mI (5080) RADIO: I2S configured: 44100 Hz, 2 ch[0m
+[0;32mI (5080) RADIO: MP3: 44100 Hz, 2 ch, 128 kbps[0m

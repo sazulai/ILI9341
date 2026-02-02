@@ -1,0 +1,2 @@
+source /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/gdbinit/symbols
+source /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/gdbinit/connect

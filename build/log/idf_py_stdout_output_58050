@@ -1,0 +1,938 @@
+Command: /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.elf /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/bootloader.elf -m '/home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/sharon/esp/esp-idf/tools/idf.py'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Feb  2 2026 11:31:08[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (76) boot:  3 spiffs           Unknown data     01 82 00210000 001f0000[0m
+[0;32mI (82) boot: End of partition table[0m
+[0;32mI (86) esp_image: segment 0: paddr=00010020 vaddr=3c170020 size=69680h (431744) map[0m
+[0;32mI (169) esp_image: segment 1: paddr=000796a8 vaddr=3fc9ef00 size=0573ch ( 22332) load[0m
+[0;32mI (174) esp_image: segment 2: paddr=0007edec vaddr=40374000 size=0122ch (  4652) load[0m
+[0;32mI (175) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=160ae4h (1444580) map[0m
+[0;32mI (435) esp_image: segment 4: paddr=001e0b0c vaddr=4037522c size=19c4ch (105548) load[0m
+[0;32mI (458) esp_image: segment 5: paddr=001fa760 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (469) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (469) boot: Disabling RNG early entropy source...[0m
+[0;32mI (480) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (480) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (480) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (482) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (486) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (491) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (495) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (500) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (504) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (509) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (514) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (519) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (523) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (526) esp_psram: Speed: 80MHz[0m
+[0;32mI (529) cpu_start: Multicore app[0m
+[0;32mI (965) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (974) cpu_start: Pro cpu start user code[0m
+[0;32mI (974) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (974) app_init: Application information:[0m
+[0;32mI (974) app_init: Project name:     internet_radio[0m
+[0;32mI (979) app_init: App version:      1[0m
+[0;32mI (982) app_init: Compile time:     Feb  2 2026 12:42:29[0m
+[0;32mI (987) app_init: ELF file SHA256:  df6f838e3...[0m
+[0;32mI (991) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (995) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (999) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1003) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1007) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1013) heap_init: At 3FCB8718 len 00030FF8 (195 KiB): RAM[0m
+[0;32mI (1018) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1024) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1029) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1035) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1042) spi_flash: detected chip: generic[0m
+[0;32mI (1045) spi_flash: flash io: dio[0m
+[0;32mI (1051) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1054) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1061) main_task: Started on CPU0[0m
+[0;32mI (1085) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1086) main_task: Calling app_main()[0m
+[0;32mI (1234) RADIO: Loaded 28 stations[0m
+[0;32mI (1236) ili9341: LCD panel create success, version: 1.2.0[0m
+[0;32mI (1357) LVGL: Starting LVGL task[0m
+[0;32mI (1363) RADIO: Encoder task started[0m
+[0;32mI (1363) RADIO: Encoder init complete[0m
+[0;32mI (1469) pp: pp rom version: e7ae62f[0m
+[0;32mI (1470) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1472) wifi:wifi driver task: 3fcdfd78, prio:23, stack:6656, core=0[0m
+[0;32mI (1487) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (1488) wifi:wifi certification version: v7.0[0m
+[0;32mI (1488) wifi:config NVS flash: enabled[0m
+[0;32mI (1488) wifi:config nano formatting: disabled[0m
+[0;32mI (1492) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1497) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1501) wifi:Init management short buffer num: 32[0m
+[0;32mI (1506) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1510) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1514) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1518) wifi:Init static rx buffer num: 4[0m
+[0;32mI (1522) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1527) wifi_init: rx ba win: 6[0m
+[0;32mI (1529) wifi_init: accept mbox: 6[0m
+[0;32mI (1532) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1535) wifi_init: udp mbox: 6[0m
+[0;32mI (1538) wifi_init: tcp mbox: 6[0m
+[0;32mI (1541) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1544) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1547) wifi_init: tcp mss: 1440[0m
+[0;32mI (1551) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1554) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1561) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1602) wifi:mode : sta (10:20:ba:44:4f:38)[0m
+[0;32mI (1603) wifi:enable tsf[0m
+[0;32mI (1606) wifi:Set ps type: 1, coexist: 0[0m
+
+[0;32mI (1615) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1616) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1620) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1627) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1657) wifi:connected with MDS, aid = 9, channel 1, BW20, bssid = a2:b5:3c:b8:51:16[0m
+[0;32mI (1658) wifi:security: WPA2-PSK, phy: bgn, rssi: -51[0m
+[0;32mI (1662) wifi:pm start, type: 1[0m
+
+[0;32mI (1662) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1670) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1679) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1690) wifi:<ba-add>idx:0 (ifx:0, a2:b5:3c:b8:51:16), tid:6, ssn:1, winSize:64[0m
+[0;32mI (1743) wifi:<ba-add>idx:1 (ifx:0, a2:b5:3c:b8:51:16), tid:7, ssn:1, winSize:64[0m
+[0;32mI (2698) esp_netif_handlers: sta ip: 192.168.1.249, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3115) RADIO: Volume set to 15 (Audio lib: 10)[0m
+[0;32mI (3115) RADIO: Initialization complete. Entering main loop.[0m
+[0;32mI (3116) main_task: Returned from app_main()[0m
+[0;32mI (3897) RADIO: Encoder event received from queue[0m
+[0;32mI (3898) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (3910) RADIO: Encoder event received from queue[0m
+[0;32mI (3910) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (3910) RADIO: Encoder event received from queue[0m
+[0;32mI (3912) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (3917) RADIO: Encoder event received from queue[0m
+[0;32mI (3921) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (3926) RADIO: Encoder event received from queue[0m
+[0;32mI (3930) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (3935) RADIO: Encoder event received from queue[0m
+[0;32mI (3940) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (3944) RADIO: Encoder event received from queue[0m
+[0;32mI (3948) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (3953) RADIO: Encoder event received from queue[0m
+[0;32mI (3957) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (3962) RADIO: Encoder event received from queue[0m
+[0;32mI (3967) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (3971) RADIO: Encoder event received from queue[0m
+[0;32mI (3975) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (3980) RADIO: Encoder event received from queue[0m
+[0;32mI (3985) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (3989) RADIO: Encoder event received from queue[0m
+[0;32mI (3994) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (3998) RADIO: Encoder event received from queue[0m
+[0;32mI (4003) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (4562) RADIO: Encoder event received from queue[0m
+[0;32mI (4562) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (4570) RADIO: Encoder event received from queue[0m
+[0;32mI (4570) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (4570) RADIO: Encoder event received from queue[0m
+[0;32mI (4573) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (4578) RADIO: Encoder event received from queue[0m
+[0;32mI (4582) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (4977) RADIO: Encoder event received from queue[0m
+[0;32mI (4978) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (4987) RADIO: Encoder event received from queue[0m
+[0;32mI (4987) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (5686) RADIO: Encoder event received from queue[0m
+[0;32mI (5686) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (5687) RADIO: Encoder event received from queue[0m
+[0;32mI (5689) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (5693) RADIO: Encoder event received from queue[0m
+[0;32mI (5698) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (5735) RADIO: Encoder event received from queue[0m
+[0;32mI (5735) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6102) RADIO: Encoder event received from queue[0m
+[0;32mI (6102) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6102) RADIO: Encoder event received from queue[0m
+[0;32mI (6104) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6109) RADIO: Encoder event received from queue[0m
+[0;32mI (6113) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6118) RADIO: Encoder event received from queue[0m
+[0;32mI (6122) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6127) RADIO: Encoder event received from queue[0m
+[0;32mI (6131) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6136) RADIO: Encoder event received from queue[0m
+[0;32mI (6140) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6145) RADIO: Encoder event received from queue[0m
+[0;32mI (6149) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6154) RADIO: Encoder event received from queue[0m
+[0;32mI (6158) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6163) RADIO: Encoder event received from queue[0m
+[0;32mI (6167) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6172) RADIO: Encoder event received from queue[0m
+[0;32mI (6176) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6181) RADIO: Encoder event received from queue[0m
+[0;32mI (6185) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6190) RADIO: Encoder event received from queue[0m
+[0;32mI (6194) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6199) RADIO: Encoder event received from queue[0m
+[0;32mI (6203) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6208) RADIO: Encoder event received from queue[0m
+[0;32mI (6212) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6217) RADIO: Encoder event received from queue[0m
+[0;32mI (6221) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6226) RADIO: Encoder event received from queue[0m
+[0;32mI (6231) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6501) RADIO: Encoder event received from queue[0m
+[0;32mI (6501) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6502) RADIO: Encoder event received from queue[0m
+[0;32mI (6504) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6508) RADIO: Encoder event received from queue[0m
+[0;32mI (6513) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6517) RADIO: Encoder event received from queue[0m
+[0;32mI (6522) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6526) RADIO: Encoder event received from queue[0m
+[0;32mI (6531) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6535) RADIO: Encoder event received from queue[0m
+[0;32mI (6540) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6544) RADIO: Encoder event received from queue[0m
+[0;32mI (6549) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6553) RADIO: Encoder event received from queue[0m
+[0;32mI (6558) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6562) RADIO: Encoder event received from queue[0m
+[0;32mI (6567) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6571) RADIO: Encoder event received from queue[0m
+[0;32mI (6576) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6580) RADIO: Encoder event received from queue[0m
+[0;32mI (6585) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6589) RADIO: Encoder event received from queue[0m
+[0;32mI (6594) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6598) RADIO: Encoder event received from queue[0m
+[0;32mI (6603) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6607) RADIO: Encoder event received from queue[0m
+[0;32mI (6612) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6635) RADIO: Encoder event received from queue[0m
+[0;32mI (6635) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6646) RADIO: Encoder event received from queue[0m
+[0;32mI (6646) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6646) RADIO: Encoder event received from queue[0m
+[0;32mI (6648) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6653) RADIO: Encoder event received from queue[0m
+[0;32mI (6657) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6662) RADIO: Encoder event received from queue[0m
+[0;32mI (6666) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6671) RADIO: Encoder event received from queue[0m
+[0;32mI (6676) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6680) RADIO: Encoder event received from queue[0m
+[0;32mI (6684) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6689) RADIO: Encoder event received from queue[0m
+[0;32mI (6694) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6754) RADIO: Encoder event received from queue[0m
+[0;32mI (6754) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6779) RADIO: Encoder event received from queue[0m
+[0;32mI (6779) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (6779) RADIO: Encoder event received from queue[0m
+[0;32mI (6781) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (6786) RADIO: Encoder event received from queue[0m
+[0;32mI (6790) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (7367) RADIO: Encoder event received from queue[0m
+[0;32mI (7367) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7382) RADIO: Encoder event received from queue[0m
+[0;32mI (7382) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7468) RADIO: Encoder event received from queue[0m
+[0;32mI (7468) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7512) RADIO: Encoder event received from queue[0m
+[0;32mI (7512) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7646) RADIO: Encoder event received from queue[0m
+[0;32mI (7646) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7684) RADIO: Encoder event received from queue[0m
+[0;32mI (7684) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7722) RADIO: Encoder event received from queue[0m
+[0;32mI (7722) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7722) RADIO: Encoder event received from queue[0m
+[0;32mI (7724) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (7729) RADIO: Encoder event received from queue[0m
+[0;32mI (7733) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7738) RADIO: Encoder event received from queue[0m
+[0;32mI (7742) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (7747) RADIO: Encoder event received from queue[0m
+[0;32mI (7751) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7756) RADIO: Encoder event received from queue[0m
+[0;32mI (7760) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7765) RADIO: Encoder event received from queue[0m
+[0;32mI (7769) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7774) RADIO: Encoder event received from queue[0m
+[0;32mI (7778) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7955) RADIO: Encoder event received from queue[0m
+[0;32mI (7955) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (7957) RADIO: Encoder event received from queue[0m
+[0;32mI (7957) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7962) RADIO: Encoder event received from queue[0m
+[0;32mI (7966) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (7971) RADIO: Encoder event received from queue[0m
+[0;32mI (7975) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (7980) RADIO: Encoder event received from queue[0m
+[0;32mI (7984) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (7989) RADIO: Encoder event received from queue[0m
+[0;32mI (7993) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (7998) RADIO: Encoder event received from queue[0m
+[0;32mI (8002) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8007) RADIO: Encoder event received from queue[0m
+[0;32mI (8011) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8016) RADIO: Encoder event received from queue[0m
+[0;32mI (8020) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8025) RADIO: Encoder event received from queue[0m
+[0;32mI (8029) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8034) RADIO: Encoder event received from queue[0m
+[0;32mI (8038) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8043) RADIO: Encoder event received from queue[0m
+[0;32mI (8047) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8052) RADIO: Encoder event received from queue[0m
+[0;32mI (8056) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8061) RADIO: Encoder event received from queue[0m
+[0;32mI (8065) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8070) RADIO: Encoder event received from queue[0m
+[0;32mI (8074) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8079) RADIO: Encoder event received from queue[0m
+[0;32mI (8084) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8088) RADIO: Encoder event received from queue[0m
+[0;32mI (8092) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8097) RADIO: Encoder event received from queue[0m
+[0;32mI (8101) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8106) RADIO: Encoder event received from queue[0m
+[0;32mI (8110) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8115) RADIO: Encoder event received from queue[0m
+[0;32mI (8119) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8124) RADIO: Encoder event received from queue[0m
+[0;32mI (8128) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8133) RADIO: Encoder event received from queue[0m
+[0;32mI (8137) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8142) RADIO: Encoder event received from queue[0m
+[0;32mI (8146) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8151) RADIO: Encoder event received from queue[0m
+[0;32mI (8156) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8160) RADIO: Encoder event received from queue[0m
+[0;32mI (8164) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8169) RADIO: Encoder event received from queue[0m
+[0;32mI (8173) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8181) RADIO: Encoder event received from queue[0m
+[0;32mI (8182) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8189) RADIO: Encoder event received from queue[0m
+[0;32mI (8191) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8196) RADIO: Encoder event received from queue[0m
+[0;32mI (8200) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8205) RADIO: Encoder event received from queue[0m
+[0;32mI (8209) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8214) RADIO: Encoder event received from queue[0m
+[0;32mI (8218) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8223) RADIO: Encoder event received from queue[0m
+[0;32mI (8227) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8446) RADIO: Encoder event received from queue[0m
+[0;32mI (8446) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8452) RADIO: Encoder event received from queue[0m
+[0;32mI (8452) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8453) RADIO: Encoder event received from queue[0m
+[0;32mI (8458) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8462) RADIO: Encoder event received from queue[0m
+[0;32mI (8467) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8472) RADIO: Encoder event received from queue[0m
+[0;32mI (8476) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8481) RADIO: Encoder event received from queue[0m
+[0;32mI (8485) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8490) RADIO: Encoder event received from queue[0m
+[0;32mI (8494) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8499) RADIO: Encoder event received from queue[0m
+[0;32mI (8503) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8508) RADIO: Encoder event received from queue[0m
+[0;32mI (8512) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8517) RADIO: Encoder event received from queue[0m
+[0;32mI (8521) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8526) RADIO: Encoder event received from queue[0m
+[0;32mI (8530) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8535) RADIO: Encoder event received from queue[0m
+[0;32mI (8539) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8544) RADIO: Encoder event received from queue[0m
+[0;32mI (8548) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8553) RADIO: Encoder event received from queue[0m
+[0;32mI (8557) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8562) RADIO: Encoder event received from queue[0m
+[0;32mI (8566) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8571) RADIO: Encoder event received from queue[0m
+[0;32mI (8576) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8580) RADIO: Encoder event received from queue[0m
+[0;32mI (8584) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8589) RADIO: Encoder event received from queue[0m
+[0;32mI (8593) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8620) RADIO: Encoder event received from queue[0m
+[0;32mI (8620) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8623) RADIO: Encoder event received from queue[0m
+[0;32mI (8623) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8627) RADIO: Encoder event received from queue[0m
+[0;32mI (8631) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8636) RADIO: Encoder event received from queue[0m
+[0;32mI (8640) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8645) RADIO: Encoder event received from queue[0m
+[0;32mI (8649) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8654) RADIO: Encoder event received from queue[0m
+[0;32mI (8658) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8905) RADIO: Encoder event received from queue[0m
+[0;32mI (8905) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8912) RADIO: Encoder event received from queue[0m
+[0;32mI (8912) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8960) RADIO: Encoder event received from queue[0m
+[0;32mI (8960) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8966) RADIO: Encoder event received from queue[0m
+[0;32mI (8966) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8967) RADIO: Encoder event received from queue[0m
+[0;32mI (8971) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8976) RADIO: Encoder event received from queue[0m
+[0;32mI (8980) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (8985) RADIO: Encoder event received from queue[0m
+[0;32mI (8989) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8994) RADIO: Encoder event received from queue[0m
+[0;32mI (8998) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9003) RADIO: Encoder event received from queue[0m
+[0;32mI (9007) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9012) RADIO: Encoder event received from queue[0m
+[0;32mI (9016) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9021) RADIO: Encoder event received from queue[0m
+[0;32mI (9025) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9030) RADIO: Encoder event received from queue[0m
+[0;32mI (9034) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9389) RADIO: Encoder event received from queue[0m
+[0;32mI (9389) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9399) RADIO: Encoder event received from queue[0m
+[0;32mI (9399) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9399) RADIO: Encoder event received from queue[0m
+[0;32mI (9402) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9406) RADIO: Encoder event received from queue[0m
+[0;32mI (9410) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9428) RADIO: Encoder event received from queue[0m
+[0;32mI (9428) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9434) RADIO: Encoder event received from queue[0m
+[0;32mI (9434) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9435) RADIO: Encoder event received from queue[0m
+[0;32mI (9439) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9444) RADIO: Encoder event received from queue[0m
+[0;32mI (9448) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9453) RADIO: Encoder event received from queue[0m
+[0;32mI (9458) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9462) RADIO: Encoder event received from queue[0m
+[0;32mI (9466) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9471) RADIO: Encoder event received from queue[0m
+[0;32mI (9476) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9480) RADIO: Encoder event received from queue[0m
+[0;32mI (9485) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9489) RADIO: Encoder event received from queue[0m
+[0;32mI (9494) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9498) RADIO: Encoder event received from queue[0m
+[0;32mI (9503) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9507) RADIO: Encoder event received from queue[0m
+[0;32mI (9512) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9516) RADIO: Encoder event received from queue[0m
+[0;32mI (9521) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9525) RADIO: Encoder event received from queue[0m
+[0;32mI (9530) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9552) RADIO: Encoder event received from queue[0m
+[0;32mI (9552) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9559) RADIO: Encoder event received from queue[0m
+[0;32mI (9559) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9559) RADIO: Encoder event received from queue[0m
+[0;32mI (9563) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9568) RADIO: Encoder event received from queue[0m
+[0;32mI (9572) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9577) RADIO: Encoder event received from queue[0m
+[0;32mI (9581) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9586) RADIO: Encoder event received from queue[0m
+[0;32mI (9590) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9595) RADIO: Encoder event received from queue[0m
+[0;32mI (9599) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9604) RADIO: Encoder event received from queue[0m
+[0;32mI (9608) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9613) RADIO: Encoder event received from queue[0m
+[0;32mI (9617) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9622) RADIO: Encoder event received from queue[0m
+[0;32mI (9626) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9631) RADIO: Encoder event received from queue[0m
+[0;32mI (9635) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9640) RADIO: Encoder event received from queue[0m
+[0;32mI (9644) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9649) RADIO: Encoder event received from queue[0m
+[0;32mI (9653) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9658) RADIO: Encoder event received from queue[0m
+[0;32mI (9662) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9667) RADIO: Encoder event received from queue[0m
+[0;32mI (9672) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9676) RADIO: Encoder event received from queue[0m
+[0;32mI (9681) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9685) RADIO: Encoder event received from queue[0m
+[0;32mI (9690) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9694) RADIO: Encoder event received from queue[0m
+[0;32mI (9699) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9703) RADIO: Encoder event received from queue[0m
+[0;32mI (9708) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9712) RADIO: Encoder event received from queue[0m
+[0;32mI (9717) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9722) RADIO: Encoder event received from queue[0m
+[0;32mI (9726) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9731) RADIO: Encoder event received from queue[0m
+[0;32mI (9735) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9740) RADIO: Encoder event received from queue[0m
+[0;32mI (9744) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9749) RADIO: Encoder event received from queue[0m
+[0;32mI (9753) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9758) RADIO: Encoder event received from queue[0m
+[0;32mI (9762) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9767) RADIO: Encoder event received from queue[0m
+[0;32mI (9771) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9776) RADIO: Encoder event received from queue[0m
+[0;32mI (9780) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9785) RADIO: Encoder event received from queue[0m
+[0;32mI (9789) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10017) RADIO: Encoder event received from queue[0m
+[0;32mI (10017) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10019) RADIO: Encoder event received from queue[0m
+[0;32mI (10019) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10024) RADIO: Encoder event received from queue[0m
+[0;32mI (10029) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10033) RADIO: Encoder event received from queue[0m
+[0;32mI (10038) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10042) RADIO: Encoder event received from queue[0m
+[0;32mI (10047) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10052) RADIO: Encoder event received from queue[0m
+[0;32mI (10056) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10061) RADIO: Encoder event received from queue[0m
+[0;32mI (10065) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10070) RADIO: Encoder event received from queue[0m
+[0;32mI (10074) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10079) RADIO: Encoder event received from queue[0m
+[0;32mI (10084) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10088) RADIO: Encoder event received from queue[0m
+[0;32mI (10093) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10097) RADIO: Encoder event received from queue[0m
+[0;32mI (10102) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10107) RADIO: Encoder event received from queue[0m
+[0;32mI (10111) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10116) RADIO: Encoder event received from queue[0m
+[0;32mI (10120) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10125) RADIO: Encoder event received from queue[0m
+[0;32mI (10129) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10134) RADIO: Encoder event received from queue[0m
+[0;32mI (10139) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10143) RADIO: Encoder event received from queue[0m
+[0;32mI (10148) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10153) RADIO: Encoder event received from queue[0m
+[0;32mI (10157) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10162) RADIO: Encoder event received from queue[0m
+[0;32mI (10166) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10171) RADIO: Encoder event received from queue[0m
+[0;32mI (10176) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10180) RADIO: Encoder event received from queue[0m
+[0;32mI (10185) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10189) RADIO: Encoder event received from queue[0m
+[0;32mI (10194) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10198) RADIO: Encoder event received from queue[0m
+[0;32mI (10203) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10208) RADIO: Encoder event received from queue[0m
+[0;32mI (10212) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10217) RADIO: Encoder event received from queue[0m
+[0;32mI (10221) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10226) RADIO: Encoder event received from queue[0m
+[0;32mI (10230) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10235) RADIO: Encoder event received from queue[0m
+[0;32mI (10240) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10244) RADIO: Encoder event received from queue[0m
+[0;32mI (10249) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10254) RADIO: Encoder event received from queue[0m
+[0;32mI (10258) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10263) RADIO: Encoder event received from queue[0m
+[0;32mI (10267) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10272) RADIO: Encoder event received from queue[0m
+[0;32mI (10276) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10281) RADIO: Encoder event received from queue[0m
+[0;32mI (10285) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10290) RADIO: Encoder event received from queue[0m
+[0;32mI (10295) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10299) RADIO: Encoder event received from queue[0m
+[0;32mI (10304) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10309) RADIO: Encoder event received from queue[0m
+[0;32mI (10313) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10320) RADIO: Encoder event received from queue[0m
+[0;32mI (10322) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10327) RADIO: Encoder event received from queue[0m
+[0;32mI (10331) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10336) RADIO: Encoder event received from queue[0m
+[0;32mI (10340) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10345) RADIO: Encoder event received from queue[0m
+[0;32mI (10350) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10354) RADIO: Encoder event received from queue[0m
+[0;32mI (10359) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10580) RADIO: Encoder event received from queue[0m
+[0;32mI (10580) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10590) RADIO: Encoder event received from queue[0m
+[0;32mI (10590) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10623) RADIO: Encoder event received from queue[0m
+[0;32mI (10623) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10623) RADIO: Encoder event received from queue[0m
+[0;32mI (10625) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10630) RADIO: Encoder event received from queue[0m
+[0;32mI (10634) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10639) RADIO: Encoder event received from queue[0m
+[0;32mI (10644) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10752) RADIO: Encoder event received from queue[0m
+[0;32mI (10752) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10765) RADIO: Encoder event received from queue[0m
+[0;32mI (10765) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10882) RADIO: Encoder event received from queue[0m
+[0;32mI (10882) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10882) RADIO: Encoder event received from queue[0m
+[0;32mI (10884) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10889) RADIO: Encoder event received from queue[0m
+[0;32mI (10894) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10898) RADIO: Encoder event received from queue[0m
+[0;32mI (10903) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10911) RADIO: Encoder event received from queue[0m
+[0;32mI (10912) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10917) RADIO: Encoder event received from queue[0m
+[0;32mI (10921) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10926) RADIO: Encoder event received from queue[0m
+[0;32mI (10931) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10935) RADIO: Encoder event received from queue[0m
+[0;32mI (10940) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10944) RADIO: Encoder event received from queue[0m
+[0;32mI (10949) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10954) RADIO: Encoder event received from queue[0m
+[0;32mI (10958) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10963) RADIO: Encoder event received from queue[0m
+[0;32mI (10967) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10972) RADIO: Encoder event received from queue[0m
+[0;32mI (10977) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10981) RADIO: Encoder event received from queue[0m
+[0;32mI (10986) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10990) RADIO: Encoder event received from queue[0m
+[0;32mI (10995) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11000) RADIO: Encoder event received from queue[0m
+[0;32mI (11004) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11009) RADIO: Encoder event received from queue[0m
+[0;32mI (11013) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11018) RADIO: Encoder event received from queue[0m
+[0;32mI (11023) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11027) RADIO: Encoder event received from queue[0m
+[0;32mI (11032) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11036) RADIO: Encoder event received from queue[0m
+[0;32mI (11041) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11046) RADIO: Encoder event received from queue[0m
+[0;32mI (11050) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11055) RADIO: Encoder event received from queue[0m
+[0;32mI (11059) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11064) RADIO: Encoder event received from queue[0m
+[0;32mI (11069) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11073) RADIO: Encoder event received from queue[0m
+[0;32mI (11078) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11083) RADIO: Encoder event received from queue[0m
+[0;32mI (11087) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11092) RADIO: Encoder event received from queue[0m
+[0;32mI (11096) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11101) RADIO: Encoder event received from queue[0m
+[0;32mI (11106) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11110) RADIO: Encoder event received from queue[0m
+[0;32mI (11115) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11120) RADIO: Encoder event received from queue[0m
+[0;32mI (11124) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11262) RADIO: Encoder event received from queue[0m
+[0;32mI (11262) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11262) RADIO: Encoder event received from queue[0m
+[0;32mI (11264) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11269) RADIO: Encoder event received from queue[0m
+[0;32mI (11274) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11278) RADIO: Encoder event received from queue[0m
+[0;32mI (11283) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11287) RADIO: Encoder event received from queue[0m
+[0;32mI (11292) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11297) RADIO: Encoder event received from queue[0m
+[0;32mI (11301) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11306) RADIO: Encoder event received from queue[0m
+[0;32mI (11310) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11315) RADIO: Encoder event received from queue[0m
+[0;32mI (11319) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11324) RADIO: Encoder event received from queue[0m
+[0;32mI (11329) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11333) RADIO: Encoder event received from queue[0m
+[0;32mI (11338) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11342) RADIO: Encoder event received from queue[0m
+[0;32mI (11347) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11352) RADIO: Encoder event received from queue[0m
+[0;32mI (11356) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11361) RADIO: Encoder event received from queue[0m
+[0;32mI (11365) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11370) RADIO: Encoder event received from queue[0m
+[0;32mI (11374) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11379) RADIO: Encoder event received from queue[0m
+[0;32mI (11384) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11388) RADIO: Encoder event received from queue[0m
+[0;32mI (11393) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11397) RADIO: Encoder event received from queue[0m
+[0;32mI (11402) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11406) RADIO: Encoder event received from queue[0m
+[0;32mI (11411) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11416) RADIO: Encoder event received from queue[0m
+[0;32mI (11420) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11425) RADIO: Encoder event received from queue[0m
+[0;32mI (11429) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11434) RADIO: Encoder event received from queue[0m
+[0;32mI (11438) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11443) RADIO: Encoder event received from queue[0m
+[0;32mI (11447) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11452) RADIO: Encoder event received from queue[0m
+[0;32mI (11457) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11461) RADIO: Encoder event received from queue[0m
+[0;32mI (11466) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11498) RADIO: Encoder event received from queue[0m
+[0;32mI (11498) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (14389) RADIO: Encoder event received from queue[0m
+[0;32mI (14389) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (14389) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (14392) RADIO: main_menu_event_handler: Clicked on [Control][0m
+[0;32mI (14639) RADIO: Encoder event received from queue[0m
+[0;32mI (14639) RADIO: Encoder PRESS event debounced[0m
+[0;32mI (14639) RADIO: Encoder event received from queue[0m
+[0;32mI (14641) RADIO: Encoder PRESS event debounced[0m
+[0;32mI (14645) RADIO: Encoder event received from queue[0m
+[0;32mI (14650) RADIO: Encoder PRESS event debounced[0m
+[0;32mI (14654) RADIO: Encoder event received from queue[0m
+[0;32mI (14658) RADIO: Encoder PRESS event debounced[0m
+[0;32mI (14662) RADIO: Encoder event received from queue[0m
+[0;32mI (14667) RADIO: Encoder PRESS event debounced[0m
+[0;32mI (14671) RADIO: Encoder event received from queue[0m
+[0;32mI (14676) RADIO: Encoder PRESS event debounced[0m
+[0;32mI (15297) RADIO: Encoder event received from queue[0m
+[0;32mI (15297) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (15458) RADIO: Encoder event received from queue[0m
+[0;32mI (15458) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (15509) RADIO: Encoder event received from queue[0m
+[0;32mI (15509) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (15870) RADIO: Encoder event received from queue[0m
+[0;32mI (15870) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15879) RADIO: Encoder event received from queue[0m
+[0;32mI (15879) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15943) RADIO: Encoder event received from queue[0m
+[0;32mI (15943) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15950) RADIO: Encoder event received from queue[0m
+[0;32mI (15950) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15950) RADIO: Encoder event received from queue[0m
+[0;32mI (15954) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15959) RADIO: Encoder event received from queue[0m
+[0;32mI (15963) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15968) RADIO: Encoder event received from queue[0m
+[0;32mI (15973) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15977) RADIO: Encoder event received from queue[0m
+[0;32mI (15982) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15986) RADIO: Encoder event received from queue[0m
+[0;32mI (15991) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (15995) RADIO: Encoder event received from queue[0m
+[0;32mI (16000) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16005) RADIO: Encoder event received from queue[0m
+[0;32mI (16009) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16014) RADIO: Encoder event received from queue[0m
+[0;32mI (16018) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16023) RADIO: Encoder event received from queue[0m
+[0;32mI (16027) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16032) RADIO: Encoder event received from queue[0m
+[0;32mI (16037) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16041) RADIO: Encoder event received from queue[0m
+[0;32mI (16046) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16050) RADIO: Encoder event received from queue[0m
+[0;32mI (16055) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16060) RADIO: Encoder event received from queue[0m
+[0;32mI (16064) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16069) RADIO: Encoder event received from queue[0m
+[0;32mI (16073) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16078) RADIO: Encoder event received from queue[0m
+[0;32mI (16082) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16087) RADIO: Encoder event received from queue[0m
+[0;32mI (16092) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16096) RADIO: Encoder event received from queue[0m
+[0;32mI (16101) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16105) RADIO: Encoder event received from queue[0m
+[0;32mI (16110) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16115) RADIO: Encoder event received from queue[0m
+[0;32mI (16119) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16124) RADIO: Encoder event received from queue[0m
+[0;32mI (16128) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16133) RADIO: Encoder event received from queue[0m
+[0;32mI (16138) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16142) RADIO: Encoder event received from queue[0m
+[0;32mI (16147) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16151) RADIO: Encoder event received from queue[0m
+[0;32mI (16156) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16161) RADIO: Encoder event received from queue[0m
+[0;32mI (16165) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16170) RADIO: Encoder event received from queue[0m
+[0;32mI (16174) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16179) RADIO: Encoder event received from queue[0m
+[0;32mI (16183) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16188) RADIO: Encoder event received from queue[0m
+[0;32mI (16193) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16197) RADIO: Encoder event received from queue[0m
+[0;32mI (16202) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16344) RADIO: Encoder event received from queue[0m
+[0;32mI (16344) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16344) RADIO: Encoder event received from queue[0m
+[0;32mI (16346) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16351) RADIO: Encoder event received from queue[0m
+[0;32mI (16356) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16360) RADIO: Encoder event received from queue[0m
+[0;32mI (16365) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16370) RADIO: Encoder event received from queue[0m
+[0;32mI (16374) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16379) RADIO: Encoder event received from queue[0m
+[0;32mI (16383) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16388) RADIO: Encoder event received from queue[0m
+[0;32mI (16393) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16397) RADIO: Encoder event received from queue[0m
+[0;32mI (16402) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16406) RADIO: Encoder event received from queue[0m
+[0;32mI (16411) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16416) RADIO: Encoder event received from queue[0m
+[0;32mI (16420) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16425) RADIO: Encoder event received from queue[0m
+[0;32mI (16429) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16434) RADIO: Encoder event received from queue[0m
+[0;32mI (16438) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16443) RADIO: Encoder event received from queue[0m
+[0;32mI (16448) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16453) RADIO: Encoder event received from queue[0m
+[0;32mI (16457) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16462) RADIO: Encoder event received from queue[0m
+[0;32mI (16466) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16471) RADIO: Encoder event received from queue[0m
+[0;32mI (16475) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16480) RADIO: Encoder event received from queue[0m
+[0;32mI (16485) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16489) RADIO: Encoder event received from queue[0m
+[0;32mI (16494) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16499) RADIO: Encoder event received from queue[0m
+[0;32mI (16503) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16508) RADIO: Encoder event received from queue[0m
+[0;32mI (16513) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16517) RADIO: Encoder event received from queue[0m
+[0;32mI (16522) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16527) RADIO: Encoder event received from queue[0m
+[0;32mI (16531) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16536) RADIO: Encoder event received from queue[0m
+[0;32mI (16540) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16545) RADIO: Encoder event received from queue[0m
+[0;32mI (16549) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16554) RADIO: Encoder event received from queue[0m
+[0;32mI (16558) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16563) RADIO: Encoder event received from queue[0m
+[0;32mI (16568) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16572) RADIO: Encoder event received from queue[0m
+[0;32mI (16577) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16581) RADIO: Encoder event received from queue[0m
+[0;32mI (16586) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16591) RADIO: Encoder event received from queue[0m
+[0;32mI (16595) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16600) RADIO: Encoder event received from queue[0m
+[0;32mI (16605) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (16609) RADIO: Encoder event received from queue[0m
+[0;32mI (16614) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (16618) RADIO: Encoder event received from queue[0m
+[0;32mI (16623) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17024) RADIO: Encoder event received from queue[0m
+[0;32mI (17024) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17026) RADIO: Encoder event received from queue[0m
+[0;32mI (17027) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17032) RADIO: Encoder event received from queue[0m
+[0;32mI (17036) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17041) RADIO: Encoder event received from queue[0m
+[0;32mI (17045) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17050) RADIO: Encoder event received from queue[0m
+[0;32mI (17054) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17059) RADIO: Encoder event received from queue[0m
+[0;32mI (17064) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17068) RADIO: Encoder event received from queue[0m
+[0;32mI (17073) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17078) RADIO: Encoder event received from queue[0m
+[0;32mI (17082) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17087) RADIO: Encoder event received from queue[0m
+[0;32mI (17091) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17096) RADIO: Encoder event received from queue[0m
+[0;32mI (17100) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17106) RADIO: Encoder event received from queue[0m
+[0;32mI (17109) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17114) RADIO: Encoder event received from queue[0m
+[0;32mI (17119) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17185) RADIO: Encoder event received from queue[0m
+[0;32mI (17185) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17192) RADIO: Encoder event received from queue[0m
+[0;32mI (17192) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17244) RADIO: Encoder event received from queue[0m
+[0;32mI (17244) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17247) RADIO: Encoder event received from queue[0m
+[0;32mI (17247) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17275) RADIO: Encoder event received from queue[0m
+[0;32mI (17275) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17280) RADIO: Encoder event received from queue[0m
+[0;32mI (17280) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17631) RADIO: Encoder event received from queue[0m
+[0;32mI (17631) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17637) RADIO: Encoder event received from queue[0m
+[0;32mI (17637) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17667) RADIO: Encoder event received from queue[0m
+[0;32mI (17667) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17674) RADIO: Encoder event received from queue[0m
+[0;32mI (17674) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17675) RADIO: Encoder event received from queue[0m
+[0;32mI (17679) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17684) RADIO: Encoder event received from queue[0m
+[0;32mI (17688) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17716) RADIO: Encoder event received from queue[0m
+[0;32mI (17716) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17720) RADIO: Encoder event received from queue[0m
+[0;32mI (17720) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17723) RADIO: Encoder event received from queue[0m
+[0;32mI (17728) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17732) RADIO: Encoder event received from queue[0m
+[0;32mI (17737) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17742) RADIO: Encoder event received from queue[0m
+[0;32mI (17746) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17751) RADIO: Encoder event received from queue[0m
+[0;32mI (17755) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17760) RADIO: Encoder event received from queue[0m
+[0;32mI (17764) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17769) RADIO: Encoder event received from queue[0m
+[0;32mI (17774) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17778) RADIO: Encoder event received from queue[0m
+[0;32mI (17783) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17788) RADIO: Encoder event received from queue[0m
+[0;32mI (17792) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17797) RADIO: Encoder event received from queue[0m
+[0;32mI (17801) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17806) RADIO: Encoder event received from queue[0m
+[0;32mI (17811) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (17815) RADIO: Encoder event received from queue[0m
+[0;32mI (17820) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17824) RADIO: Encoder event received from queue[0m
+[0;32mI (17829) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (17834) RADIO: Encoder event received from queue[0m
+[0;32mI (17838) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m

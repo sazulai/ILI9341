@@ -1,0 +1,128 @@
+Command: ninja flash
+[1/6] cd /home/sharon/dev/ESP32S3/ILI9341/build/esp-idf/esptool_py && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/sharon/dev/ESP32S3/ILI9341/build/partition_table/partition-table.bin /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.bin
+internet_radio.bin binary size 0x1ea0d0 bytes. Smallest app partition is 0x200000 bytes. 0x15f30 bytes (4%) free.
+Warning: The smallest app partition is nearly full (4% free space left)!
+[2/6] Performing build step for 'bootloader'
+[1/1] cd /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/esp-idf/esptool_py && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[3/6] cd /home/sharon/dev/ESP32S3/ILI9341/build && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/spiffs/spiffsgen.py 0x1f0000 /home/sharon/dev/ESP32S3/ILI9341/spiffs_data /home/sharon/dev/ESP32S3/ILI9341/build/spiffs.bin --page-size=256 --obj-name-len=32 --meta-len=4 --use-magic --use-magic-len
+[4/6] No install step for 'bootloader'
+[5/6] Completed 'bootloader'
+[5/6] cd /home/sharon/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/sharon/esp/esp-idf -D "SERIAL_TOOL=/home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python;;/home/sharon/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/sharon/dev/ESP32S3/ILI9341/build -P /home/sharon/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x10000 internet_radio.bin 0x8000 partition_table/partition-table.bin 0x210000 spiffs.bin
+esptool.py v4.11.0
+Serial port /dev/ttyACM0
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 10:20:ba:44:4f:38
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x001fafff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00210000 to 0x003fffff...
+SHA digest in image updated
+Compressed 21056 bytes to 13389...
+Writing at 0x00000000... (100 %)
+Wrote 21056 bytes (13389 compressed) at 0x00000000 in 0.7 seconds (effective 230.0 kbit/s)...
+Hash of data verified.
+Compressed 2007248 bytes to 1306047...
+Writing at 0x00010000... (1 %)
+Writing at 0x0001b5b3... (2 %)
+Writing at 0x000289ce... (3 %)
+Writing at 0x000333b5... (5 %)
+Writing at 0x0003820c... (6 %)
+Writing at 0x0003d740... (7 %)
+Writing at 0x000420d4... (8 %)
+Writing at 0x00047a31... (10 %)
+Writing at 0x0004c0fd... (11 %)
+Writing at 0x00053544... (12 %)
+Writing at 0x000576a3... (13 %)
+Writing at 0x0005b85e... (15 %)
+Writing at 0x00060cc7... (16 %)
+Writing at 0x00068d17... (17 %)
+Writing at 0x00071590... (18 %)
+Writing at 0x0007d2bb... (20 %)
+Writing at 0x00083f91... (21 %)
+Writing at 0x0008a41c... (22 %)
+Writing at 0x00090737... (23 %)
+Writing at 0x00096565... (25 %)
+Writing at 0x0009c235... (26 %)
+Writing at 0x000a1cb4... (27 %)
+Writing at 0x000a71b5... (28 %)
+Writing at 0x000aca31... (30 %)
+Writing at 0x000b1eac... (31 %)
+Writing at 0x000b7811... (32 %)
+Writing at 0x000bc8e7... (33 %)
+Writing at 0x000c275f... (35 %)
+Writing at 0x000c7f03... (36 %)
+Writing at 0x000cdb67... (37 %)
+Writing at 0x000d3047... (38 %)
+Writing at 0x000d95bf... (40 %)
+Writing at 0x000def07... (41 %)
+Writing at 0x000e5547... (42 %)
+Writing at 0x000ea61f... (43 %)
+Writing at 0x000efb45... (45 %)
+Writing at 0x000f4fc8... (46 %)
+Writing at 0x000fa7ce... (47 %)
+Writing at 0x00100a41... (48 %)
+Writing at 0x0010699a... (50 %)
+Writing at 0x0010c5c0... (51 %)
+Writing at 0x00112ab5... (52 %)
+Writing at 0x001185e4... (53 %)
+Writing at 0x0011e83f... (55 %)
+Writing at 0x00124968... (56 %)
+Writing at 0x0012a761... (57 %)
+Writing at 0x0013068d... (58 %)
+Writing at 0x001369be... (60 %)
+Writing at 0x0013ca00... (61 %)
+Writing at 0x001429fb... (62 %)
+Writing at 0x0014839f... (63 %)
+Writing at 0x0014e092... (65 %)
+Writing at 0x0015410a... (66 %)
+Writing at 0x0015a2e2... (67 %)
+Writing at 0x00160079... (68 %)
+Writing at 0x00165e50... (70 %)
+Writing at 0x0016bb7c... (71 %)
+Writing at 0x00171a19... (72 %)
+Writing at 0x001776b7... (73 %)
+Writing at 0x0017da54... (75 %)
+Writing at 0x001838eb... (76 %)
+Writing at 0x0018948d... (77 %)
+Writing at 0x0018e661... (78 %)
+Writing at 0x00193669... (80 %)
+Writing at 0x00198ea5... (81 %)
+Writing at 0x0019e702... (82 %)
+Writing at 0x001a3c9c... (83 %)
+Writing at 0x001a91cf... (85 %)
+Writing at 0x001aea48... (86 %)
+Writing at 0x001b4d39... (87 %)
+Writing at 0x001ba188... (88 %)
+Writing at 0x001bfbf5... (90 %)
+Writing at 0x001c7488... (91 %)
+Writing at 0x001d0f57... (92 %)
+Writing at 0x001d7a6c... (93 %)
+Writing at 0x001dd957... (95 %)
+Writing at 0x001e3ac4... (96 %)
+Writing at 0x001e9c31... (97 %)
+Writing at 0x001f0599... (98 %)
+Writing at 0x001f5b24... (100 %)
+Wrote 2007248 bytes (1306047 compressed) at 0x00010000 in 29.4 seconds (effective 547.1 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 120...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (120 compressed) at 0x00008000 in 0.1 seconds (effective 344.8 kbit/s)...
+Hash of data verified.
+Compressed 2031616 bytes to 4663...
+Writing at 0x00210000... (100 %)
+Wrote 2031616 bytes (4663 compressed) at 0x00210000 in 9.8 seconds (effective 1663.4 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

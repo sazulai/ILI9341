@@ -1,0 +1,147 @@
+Command: ninja flash
+[1/11] Performing build step for 'bootloader'
+[1/1] cd /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/esp-idf/esptool_py && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[2/11] No install step for 'bootloader'
+[3/11] cd /home/sharon/dev/ESP32S3/ILI9341/build && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/spiffs/spiffsgen.py 0x1f0000 /home/sharon/dev/ESP32S3/ILI9341/spiffs_data /home/sharon/dev/ESP32S3/ILI9341/build/spiffs.bin --page-size=256 --obj-name-len=32 --meta-len=4 --use-magic --use-magic-len
+[4/11] Completed 'bootloader'
+[5/11] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj
+/home/sharon/dev/ESP32S3/ILI9341/main/main.cpp: In function 'void display_init()':
+/home/sharon/dev/ESP32S3/ILI9341/main/main.cpp:794:5: warning: missing initializer for member 'lvgl_port_display_cfg_t::control_handle' [-Wmissing-field-initializers]
+  794 |     };
+      |     ^
+/home/sharon/dev/ESP32S3/ILI9341/main/main.cpp:794:5: warning: missing initializer for member 'lvgl_port_display_cfg_t::trans_size' [-Wmissing-field-initializers]
+/home/sharon/dev/ESP32S3/ILI9341/main/main.cpp:794:5: warning: missing initializer for member 'lvgl_port_display_cfg_t::<unnamed struct>::buff_spiram' [-Wmissing-field-initializers]
+/home/sharon/dev/ESP32S3/ILI9341/main/main.cpp:794:5: warning: missing initializer for member 'lvgl_port_display_cfg_t::<unnamed struct>::sw_rotate' [-Wmissing-field-initializers]
+/home/sharon/dev/ESP32S3/ILI9341/main/main.cpp:794:5: warning: missing initializer for member 'lvgl_port_display_cfg_t::<unnamed struct>::full_refresh' [-Wmissing-field-initializers]
+/home/sharon/dev/ESP32S3/ILI9341/main/main.cpp:794:5: warning: missing initializer for member 'lvgl_port_display_cfg_t::<unnamed struct>::direct_mode' [-Wmissing-field-initializers]
+[6/11] Linking C static library esp-idf/main/libmain.a
+[7/11] Generating esp-idf/esp_system/ld/sections.ld
+[8/11] Linking CXX executable internet_radio.elf
+[9/11] Generating binary image from built executable
+esptool.py v4.11.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.bin
+[10/11] cd /home/sharon/dev/ESP32S3/ILI9341/build/esp-idf/esptool_py && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/sharon/dev/ESP32S3/ILI9341/build/partition_table/partition-table.bin /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.bin
+internet_radio.bin binary size 0x1ead60 bytes. Smallest app partition is 0x200000 bytes. 0x152a0 bytes (4%) free.
+Warning: The smallest app partition is nearly full (4% free space left)!
+[10/11] cd /home/sharon/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/sharon/esp/esp-idf -D "SERIAL_TOOL=/home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python;;/home/sharon/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/sharon/dev/ESP32S3/ILI9341/build -P /home/sharon/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x10000 internet_radio.bin 0x8000 partition_table/partition-table.bin 0x210000 spiffs.bin
+esptool.py v4.11.0
+Serial port /dev/ttyACM0
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 10:20:ba:44:4f:38
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x001fafff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00210000 to 0x003fffff...
+SHA digest in image updated
+Compressed 21056 bytes to 13389...
+Writing at 0x00000000... (100 %)
+Wrote 21056 bytes (13389 compressed) at 0x00000000 in 0.7 seconds (effective 229.8 kbit/s)...
+Hash of data verified.
+Compressed 2010464 bytes to 1307733...
+Writing at 0x00010000... (1 %)
+Writing at 0x0001b703... (2 %)
+Writing at 0x00028a95... (3 %)
+Writing at 0x0003370c... (5 %)
+Writing at 0x00038560... (6 %)
+Writing at 0x0003dabe... (7 %)
+Writing at 0x00042462... (8 %)
+Writing at 0x00047d9e... (10 %)
+Writing at 0x0004c480... (11 %)
+Writing at 0x000538b5... (12 %)
+Writing at 0x00057a38... (13 %)
+Writing at 0x0005bbcb... (15 %)
+Writing at 0x00060f34... (16 %)
+Writing at 0x00068fb7... (17 %)
+Writing at 0x00071944... (18 %)
+Writing at 0x0007d4bd... (20 %)
+Writing at 0x0008426b... (21 %)
+Writing at 0x0008a74c... (22 %)
+Writing at 0x00090b36... (23 %)
+Writing at 0x0009699b... (25 %)
+Writing at 0x0009c63f... (26 %)
+Writing at 0x000a20f0... (27 %)
+Writing at 0x000a75dd... (28 %)
+Writing at 0x000ace17... (30 %)
+Writing at 0x000b2298... (31 %)
+Writing at 0x000b7c62... (32 %)
+Writing at 0x000bccaf... (33 %)
+Writing at 0x000c2b4f... (35 %)
+Writing at 0x000c82b1... (36 %)
+Writing at 0x000cde9f... (37 %)
+Writing at 0x000d33ae... (38 %)
+Writing at 0x000d99bb... (40 %)
+Writing at 0x000df252... (41 %)
+Writing at 0x000e58d4... (42 %)
+Writing at 0x000ea9d8... (43 %)
+Writing at 0x000efd81... (45 %)
+Writing at 0x000f53a9... (46 %)
+Writing at 0x000faa48... (47 %)
+Writing at 0x00100cb1... (48 %)
+Writing at 0x00106d1a... (50 %)
+Writing at 0x0010c846... (51 %)
+Writing at 0x00112e56... (52 %)
+Writing at 0x001188f9... (53 %)
+Writing at 0x0011ec17... (55 %)
+Writing at 0x00124cf5... (56 %)
+Writing at 0x0012ab2d... (57 %)
+Writing at 0x00130a2b... (58 %)
+Writing at 0x00136d4f... (60 %)
+Writing at 0x0013cdb7... (61 %)
+Writing at 0x00142c44... (62 %)
+Writing at 0x001485e0... (63 %)
+Writing at 0x0014e2f6... (65 %)
+Writing at 0x00154360... (66 %)
+Writing at 0x0015a55c... (67 %)
+Writing at 0x001602be... (68 %)
+Writing at 0x001660c1... (70 %)
+Writing at 0x0016bdf5... (71 %)
+Writing at 0x00171c9d... (72 %)
+Writing at 0x001779f6... (73 %)
+Writing at 0x0017ddda... (75 %)
+Writing at 0x00183c1e... (76 %)
+Writing at 0x00189883... (77 %)
+Writing at 0x0018ea3e... (78 %)
+Writing at 0x001939a3... (80 %)
+Writing at 0x00199264... (81 %)
+Writing at 0x0019eae8... (82 %)
+Writing at 0x001a4062... (83 %)
+Writing at 0x001a95d6... (85 %)
+Writing at 0x001aedd3... (86 %)
+Writing at 0x001b5086... (87 %)
+Writing at 0x001ba4e2... (88 %)
+Writing at 0x001bff30... (90 %)
+Writing at 0x001c777b... (91 %)
+Writing at 0x001d0fc5... (92 %)
+Writing at 0x001d7c93... (93 %)
+Writing at 0x001ddc4d... (95 %)
+Writing at 0x001e3dee... (96 %)
+Writing at 0x001e9f25... (97 %)
+Writing at 0x001f04bc... (98 %)
+Writing at 0x001f5f6d... (100 %)
+Wrote 2010464 bytes (1307733 compressed) at 0x00010000 in 29.4 seconds (effective 547.4 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 120...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (120 compressed) at 0x00008000 in 0.1 seconds (effective 343.2 kbit/s)...
+Hash of data verified.
+Compressed 2031616 bytes to 4757...
+Writing at 0x00210000... (100 %)
+Wrote 2031616 bytes (4757 compressed) at 0x00210000 in 9.8 seconds (effective 1654.6 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

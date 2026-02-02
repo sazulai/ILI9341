@@ -1,0 +1,244 @@
+Command: /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.elf /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/bootloader.elf -m '/home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/sharon/esp/esp-idf/tools/idf.py'
+𕵅��� �ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Feb  2 2026 11:31:08[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (76) boot:  3 spiffs           Unknown data     01 82 00210000 001f0000[0m
+[0;32mI (82) boot: End of partition table[0m
+[0;32mI (86) esp_image: segment 0: paddr=00010020 vaddr=3c170020 size=69680h (431744) map[0m
+[0;32mI (169) esp_image: segment 1: paddr=000796a8 vaddr=3fc9ef00 size=0573ch ( 22332) load[0m
+[0;32mI (174) esp_image: segment 2: paddr=0007edec vaddr=40374000 size=0122ch (  4652) load[0m
+[0;32mI (175) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=160cdch (1445084) map[0m
+[0;32mI (435) esp_image: segment 4: paddr=001e0d04 vaddr=4037522c size=19c4ch (105548) load[0m
+[0;32mI (458) esp_image: segment 5: paddr=001fa958 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (469) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (469) boot: Disabling RNG early entropy source...[0m
+[0;32mI (480) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (480) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (480) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (482) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (486) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (491) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (495) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (500) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (504) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (509) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (514) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (519) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (523) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (526) esp_psram: Speed: 80MHz[0m
+[0;32mI (530) cpu_start: Multicore app[0m
+[0;32mI (965) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (974) cpu_start: Pro cpu start user code[0m
+[0;32mI (974) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (974) app_init: Application information:[0m
+[0;32mI (974) app_init: Project name:     internet_radio[0m
+[0;32mI (979) app_init: App version:      1[0m
+[0;32mI (982) app_init: Compile time:     Feb  2 2026 12:42:29[0m
+[0;32mI (987) app_init: ELF file SHA256:  e724534b7...[0m
+[0;32mI (991) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (995) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (999) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1003) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1007) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1013) heap_init: At 3FCB8730 len 00030FE0 (195 KiB): RAM[0m
+[0;32mI (1018) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1024) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1029) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1035) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1042) spi_flash: detected chip: generic[0m
+[0;32mI (1045) spi_flash: flash io: dio[0m
+[0;32mI (1051) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1054) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1061) main_task: Started on CPU0[0m
+[0;32mI (1085) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1086) main_task: Calling app_main()[0m
+[0;32mI (1234) RADIO: Loaded 28 stations[0m
+[0;32mI (1236) ili9341: LCD panel create success, version: 1.2.0[0m
+[0;32mI (1357) LVGL: Starting LVGL task[0m
+[0;32mI (1363) RADIO: Encoder task started[0m
+[0;32mI (1363) RADIO: Encoder init complete[0m
+[0;32mI (1497) pp: pp rom version: e7ae62f[0m
+[0;32mI (1498) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1499) wifi:wifi driver task: 3fce0d94, prio:23, stack:6656, core=0[0m
+[0;32mI (1514) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (1515) wifi:wifi certification version: v7.0[0m
+[0;32mI (1515) wifi:config NVS flash: enabled[0m
+[0;32mI (1515) wifi:config nano formatting: disabled[0m
+[0;32mI (1520) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1525) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1529) wifi:Init management short buffer num: 32[0m
+[0;32mI (1533) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1537) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1542) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1546) wifi:Init static rx buffer num: 4[0m
+[0;32mI (1549) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1554) wifi_init: rx ba win: 6[0m
+[0;32mI (1556) wifi_init: accept mbox: 6[0m
+[0;32mI (1559) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1563) wifi_init: udp mbox: 6[0m
+[0;32mI (1565) wifi_init: tcp mbox: 6[0m
+[0;32mI (1568) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1572) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1575) wifi_init: tcp mss: 1440[0m
+[0;32mI (1578) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1582) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1588) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1631) wifi:mode : sta (10:20:ba:44:4f:38)[0m
+[0;32mI (1632) wifi:enable tsf[0m
+[0;32mI (1635) wifi:Set ps type: 1, coexist: 0[0m
+
+[0;32mI (1644) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1645) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1649) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1656) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1686) wifi:connected with MDS, aid = 13, channel 1, BW20, bssid = a2:b5:3c:b8:51:16[0m
+[0;32mI (1687) wifi:security: WPA2-PSK, phy: bgn, rssi: -60[0m
+[0;32mI (1690) wifi:pm start, type: 1[0m
+
+[0;32mI (1691) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1699) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1712) wifi:<ba-add>idx:0 (ifx:0, a2:b5:3c:b8:51:16), tid:6, ssn:1, winSize:64[0m
+[0;32mI (1826) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1836) wifi:<ba-add>idx:1 (ifx:0, a2:b5:3c:b8:51:16), tid:7, ssn:1, winSize:64[0m
+[0;32mI (2719) esp_netif_handlers: sta ip: 192.168.1.249, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3144) RADIO: Volume set to 15 (Audio lib: 10)[0m
+[0;32mI (3145) RADIO: Initialization complete. Entering main loop.[0m
+[0;32mI (3145) main_task: Returned from app_main()[0m
+[0;32mI (8920) RADIO: Encoder event received from queue[0m
+[0;32mI (8920) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (8956) RADIO: Encoder event received from queue[0m
+[0;32mI (8956) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9894) RADIO: Encoder event received from queue[0m
+[0;32mI (9894) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9895) RADIO: Encoder event received from queue[0m
+[0;32mI (9897) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9901) RADIO: Encoder event received from queue[0m
+[0;32mI (9906) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9910) RADIO: Encoder event received from queue[0m
+[0;32mI (9915) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9919) RADIO: Encoder event received from queue[0m
+[0;32mI (9924) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9928) RADIO: Encoder event received from queue[0m
+[0;32mI (9933) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (9937) RADIO: Encoder event received from queue[0m
+[0;32mI (9942) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (9946) RADIO: Encoder event received from queue[0m
+[0;32mI (9951) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (10927) RADIO: Encoder event received from queue[0m
+[0;32mI (10927) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (10952) RADIO: Encoder event received from queue[0m
+[0;32mI (10952) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11486) RADIO: Encoder event received from queue[0m
+[0;32mI (11486) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11486) RADIO: Encoder event received from queue[0m
+[0;32mI (11488) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (11493) RADIO: Encoder event received from queue[0m
+[0;32mI (11498) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (11502) RADIO: Encoder event received from queue[0m
+[0;32mI (11507) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (12716) RADIO: Encoder event received from queue[0m
+[0;32mI (12716) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (12716) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (12719) RADIO: main_menu_event_handler: Clicked on [Radio][0m
+[0;32mI (13776) RADIO: Encoder event received from queue[0m
+[0;32mI (13777) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (13777) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (13779) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[0;32mI (13845) wifi:<ba-del>idx:0, tid:6[0m
+[0;32mI (13847) wifi:<ba-add>idx:0 (ifx:0, a2:b5:3c:b8:51:16), tid:0, ssn:1, winSize:64[0m
+[0;32mI (14526) RADIO: Encoder event received from queue[0m
+[0;32mI (14570) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (14571) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (14571) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[0;32mI (15241) RADIO: Encoder event received from queue[0m
+[0;32mI (15262) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (15262) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (15262) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[0;32mI (17198) RADIO: Encoder event received from queue[0m
+[0;32mI (17218) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (17219) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (17219) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[0;32mI (17906) RADIO: Encoder event received from queue[0m
+[0;32mI (17926) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (17927) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (17927) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[0;32mI (18620) RADIO: Encoder event received from queue[0m
+[0;32mI (18641) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (18642) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (18642) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[ 18500][E][ssl_client.cpp:36] _handle_error(): [ssl_starttls_handshake():318]: (-69) UNKNOWN ERROR CODE (0045)
+[ 18510][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -69
+[ 18521][E][ssl_client.cpp:128] start_ssl_client(): select on fd 0, errno: 9, "Bad file number"
+[ 18530][E][NetworkClientSecure.cpp:159] connect(): start_ssl_client: connect failed: -1
+[0;32mI (25751) RADIO: Encoder event received from queue[0m
+[0;32mI (25752) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (25776) RADIO: Encoder event received from queue[0m
+[0;32mI (25776) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (26833) RADIO: Encoder event received from queue[0m
+[0;32mI (26833) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (26844) RADIO: Encoder event received from queue[0m
+[0;32mI (26844) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (26904) RADIO: Encoder event received from queue[0m
+[0;32mI (26904) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (26912) RADIO: Encoder event received from queue[0m
+[0;32mI (26912) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (27809) RADIO: Encoder event received from queue[0m
+[0;32mI (27809) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (27827) RADIO: Encoder event received from queue[0m
+[0;32mI (27827) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (27972) RADIO: Encoder event received from queue[0m
+[0;32mI (27973) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (27989) RADIO: Encoder event received from queue[0m
+[0;32mI (27989) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (28186) RADIO: Encoder event received from queue[0m
+[0;32mI (28186) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (28205) RADIO: Encoder event received from queue[0m
+[0;32mI (28205) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (41007) RADIO: Encoder event received from queue[0m
+[0;32mI (41008) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (41008) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (41010) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[0;32mI (47123) RADIO: Encoder event received from queue[0m
+[0;32mI (47124) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (47159) RADIO: Encoder event received from queue[0m
+[0;32mI (47160) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (48505) RADIO: Encoder event received from queue[0m
+[0;32mI (48506) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (48596) RADIO: Encoder event received from queue[0m
+[0;32mI (48597) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (48597) RADIO: Encoder event received from queue[0m
+[0;32mI (48600) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (48604) RADIO: Encoder event received from queue[0m
+[0;32mI (48609) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (48614) RADIO: Encoder event received from queue[0m
+[0;32mI (48618) RADIO: Menu navigation: Sending LV_KEY_UP[0m
+[0;32mI (48623) RADIO: Encoder event received from queue[0m
+[0;32mI (48627) RADIO: Menu navigation: Sending LV_KEY_DOWN[0m
+[0;32mI (50134) RADIO: Encoder event received from queue[0m
+[0;32mI (50134) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (50134) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (50137) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m
+[0;32mI (52533) RADIO: Encoder event received from queue[0m
+[0;32mI (52534) RADIO: Menu navigation: PRESS event[0m
+[0;32mI (52534) RADIO: Sending CLICKED event to focused object[0m
+[0;32mI (52536) RADIO: radio_list_event_handler: Clicked on [Capital FM][0m

@@ -1,0 +1,206 @@
+Command: ninja flash
+[0/1] Re-running CMake...
+-- Minimal build - OFF
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+NOTICE: Skipping optional dependency: espressif/lan867x
+NOTICE: Skipping optional dependency: espressif/usb
+NOTICE: Skipping optional dependency: espressif/cjson
+NOTICE: Processing 32 dependencies:
+NOTICE: [1/32] chmorgan/esp-libhelix-mp3 (1.0.3)
+NOTICE: [2/32] espressif/arduino-esp32 (3.3.6)
+NOTICE: [3/32] espressif/cbor (0.6.1~4)
+NOTICE: [4/32] espressif/cmake_utilities (0.5.3)
+NOTICE: [5/32] espressif/dl_fft (0.3.1)
+NOTICE: [6/32] espressif/esp-dsp (1.7.0)
+NOTICE: [7/32] espressif/esp-modbus (1.0.18)
+NOTICE: [8/32] espressif/esp-serial-flasher (0.0.11)
+NOTICE: [9/32] espressif/esp-sr (2.3.0)
+NOTICE: [10/32] espressif/esp-zboss-lib (1.6.4)
+NOTICE: [11/32] espressif/esp-zigbee-lib (1.6.8)
+NOTICE: [12/32] espressif/esp_diag_data_store (1.0.2)
+NOTICE: [13/32] espressif/esp_diagnostics (1.2.1)
+NOTICE: [14/32] espressif/esp_insights (1.2.2)
+NOTICE: [15/32] espressif/esp_lcd_ili9341 (1.2.0)
+NOTICE: [16/32] espressif/esp_lvgl_port (2.7.0)
+NOTICE: [17/32] espressif/esp_modem (2.0.0)
+NOTICE: [18/32] espressif/esp_rainmaker (1.5.2)
+NOTICE: [19/32] espressif/esp_rcp_update (1.2.0)
+NOTICE: [20/32] espressif/esp_schedule (1.2.0)
+NOTICE: [21/32] espressif/esp_secure_cert_mgr (2.8.0)
+NOTICE: [22/32] espressif/jsmn (1.1.0)
+NOTICE: [23/32] espressif/json_generator (1.1.2)
+NOTICE: [24/32] espressif/json_parser (1.0.3)
+NOTICE: [25/32] espressif/libsodium (1.0.20~3)
+NOTICE: [26/32] espressif/mdns (1.9.1)
+NOTICE: [27/32] espressif/network_provisioning (1.0.2)
+NOTICE: [28/32] espressif/qrcode (0.1.0~2)
+NOTICE: [29/32] espressif/rmaker_common (1.4.6)
+NOTICE: [30/32] joltwallet/littlefs (1.20.4)
+NOTICE: [31/32] lvgl/lvgl (8.4.0)
+NOTICE: [32/32] idf (5.5.1)
+-- DEBUG: Use esp-modbus component folder: /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-modbus.
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+NOTICE: Skipping optional dependency: espressif/lan867x
+-- Project sdkconfig file /home/sharon/dev/ESP32S3/ILI9341/sdkconfig
+Loading defaults file /home/sharon/dev/ESP32S3/ILI9341/sdkconfig.defaults...
+/home/sharon/dev/ESP32S3/ILI9341/sdkconfig.defaults:35 CONFIG_ESP32S3_SPIRAM_SUPPORT was replaced with CONFIG_SPIRAM 
+-- Compiler supported targets: xtensa-esp-elf
+-- USING O3
+-- App "internet_radio" version: 1
+-- Adding linker script /home/sharon/dev/ESP32S3/ILI9341/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/sharon/dev/ESP32S3/ILI9341/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.wdt.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_master.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_50.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_smp.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_dtm.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_test.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ble_scan.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.newlib.ld
+-- Adding linker script /home/sharon/esp/esp-idf/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- DEBUG: Use esp-modbus component folder: /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-modbus.
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- ESP_LCD_ILI9341: 1.2.0
+-- LVGL version: 8.4.0
+-- Components: app_trace app_update audio bootloader bootloader_support bt chmorgan__esp-libhelix-mp3 cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_dac esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_system esp_timer esp_vfs_console esp_wifi espcoredump espressif__arduino-esp32 espressif__cbor espressif__cmake_utilities espressif__dl_fft espressif__esp-dsp espressif__esp-modbus espressif__esp-serial-flasher espressif__esp-sr espressif__esp-zboss-lib espressif__esp-zigbee-lib espressif__esp_diag_data_store espressif__esp_diagnostics espressif__esp_insights espressif__esp_lcd_ili9341 espressif__esp_lvgl_port espressif__esp_modem espressif__esp_rainmaker espressif__esp_rcp_update espressif__esp_schedule espressif__esp_secure_cert_mgr espressif__jsmn espressif__json_generator espressif__json_parser espressif__libsodium espressif__mdns espressif__network_provisioning espressif__qrcode espressif__rmaker_common esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 joltwallet__littlefs json log lvgl__lvgl lwip main mbedtls mqtt newlib nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread rt sdmmc soc spi_flash spiffs tcp_transport touch_element ulp unity usb vfs wear_levelling wifi_provisioning wpa_supplicant xtensa
+-- Component paths: /home/sharon/esp/esp-idf/components/app_trace /home/sharon/esp/esp-idf/components/app_update /home/sharon/dev/ESP32S3/ILI9341/components/audio /home/sharon/esp/esp-idf/components/bootloader /home/sharon/esp/esp-idf/components/bootloader_support /home/sharon/esp/esp-idf/components/bt /home/sharon/dev/ESP32S3/ILI9341/managed_components/chmorgan__esp-libhelix-mp3 /home/sharon/esp/esp-idf/components/cmock /home/sharon/esp/esp-idf/components/console /home/sharon/esp/esp-idf/components/cxx /home/sharon/esp/esp-idf/components/driver /home/sharon/esp/esp-idf/components/efuse /home/sharon/esp/esp-idf/components/esp-tls /home/sharon/esp/esp-idf/components/esp_adc /home/sharon/esp/esp-idf/components/esp_app_format /home/sharon/esp/esp-idf/components/esp_bootloader_format /home/sharon/esp/esp-idf/components/esp_coex /home/sharon/esp/esp-idf/components/esp_common /home/sharon/esp/esp-idf/components/esp_driver_ana_cmpr /home/sharon/esp/esp-idf/components/esp_driver_bitscrambler /home/sharon/esp/esp-idf/components/esp_driver_cam /home/sharon/esp/esp-idf/components/esp_driver_dac /home/sharon/esp/esp-idf/components/esp_driver_gpio /home/sharon/esp/esp-idf/components/esp_driver_gptimer /home/sharon/esp/esp-idf/components/esp_driver_i2c /home/sharon/esp/esp-idf/components/esp_driver_i2s /home/sharon/esp/esp-idf/components/esp_driver_isp /home/sharon/esp/esp-idf/components/esp_driver_jpeg /home/sharon/esp/esp-idf/components/esp_driver_ledc /home/sharon/esp/esp-idf/components/esp_driver_mcpwm /home/sharon/esp/esp-idf/components/esp_driver_parlio /home/sharon/esp/esp-idf/components/esp_driver_pcnt /home/sharon/esp/esp-idf/components/esp_driver_ppa /home/sharon/esp/esp-idf/components/esp_driver_rmt /home/sharon/esp/esp-idf/components/esp_driver_sdio /home/sharon/esp/esp-idf/components/esp_driver_sdm /home/sharon/esp/esp-idf/components/esp_driver_sdmmc /home/sharon/esp/esp-idf/components/esp_driver_sdspi /home/sharon/esp/esp-idf/components/esp_driver_spi /home/sharon/esp/esp-idf/components/esp_driver_touch_sens /home/sharon/esp/esp-idf/components/esp_driver_tsens /home/sharon/esp/esp-idf/components/esp_driver_twai /home/sharon/esp/esp-idf/components/esp_driver_uart /home/sharon/esp/esp-idf/components/esp_driver_usb_serial_jtag /home/sharon/esp/esp-idf/components/esp_eth /home/sharon/esp/esp-idf/components/esp_event /home/sharon/esp/esp-idf/components/esp_gdbstub /home/sharon/esp/esp-idf/components/esp_hid /home/sharon/esp/esp-idf/components/esp_http_client /home/sharon/esp/esp-idf/components/esp_http_server /home/sharon/esp/esp-idf/components/esp_https_ota /home/sharon/esp/esp-idf/components/esp_https_server /home/sharon/esp/esp-idf/components/esp_hw_support /home/sharon/esp/esp-idf/components/esp_lcd /home/sharon/esp/esp-idf/components/esp_local_ctrl /home/sharon/esp/esp-idf/components/esp_mm /home/sharon/esp/esp-idf/components/esp_netif /home/sharon/esp/esp-idf/components/esp_netif_stack /home/sharon/esp/esp-idf/components/esp_partition /home/sharon/esp/esp-idf/components/esp_phy /home/sharon/esp/esp-idf/components/esp_pm /home/sharon/esp/esp-idf/components/esp_psram /home/sharon/esp/esp-idf/components/esp_ringbuf /home/sharon/esp/esp-idf/components/esp_rom /home/sharon/esp/esp-idf/components/esp_security /home/sharon/esp/esp-idf/components/esp_system /home/sharon/esp/esp-idf/components/esp_timer /home/sharon/esp/esp-idf/components/esp_vfs_console /home/sharon/esp/esp-idf/components/esp_wifi /home/sharon/esp/esp-idf/components/espcoredump /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__arduino-esp32 /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__cbor /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__cmake_utilities /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__dl_fft /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-dsp /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-modbus /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-serial-flasher /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-sr /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-zboss-lib /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp-zigbee-lib /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_diag_data_store /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_diagnostics /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_insights /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_lcd_ili9341 /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_lvgl_port /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_modem /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_rainmaker /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_rcp_update /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_schedule /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__esp_secure_cert_mgr /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__jsmn /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__json_generator /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__json_parser /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__libsodium /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__mdns /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__network_provisioning /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__qrcode /home/sharon/dev/ESP32S3/ILI9341/managed_components/espressif__rmaker_common /home/sharon/esp/esp-idf/components/esptool_py /home/sharon/esp/esp-idf/components/fatfs /home/sharon/esp/esp-idf/components/freertos /home/sharon/esp/esp-idf/components/hal /home/sharon/esp/esp-idf/components/heap /home/sharon/esp/esp-idf/components/http_parser /home/sharon/esp/esp-idf/components/idf_test /home/sharon/esp/esp-idf/components/ieee802154 /home/sharon/dev/ESP32S3/ILI9341/managed_components/joltwallet__littlefs /home/sharon/esp/esp-idf/components/json /home/sharon/esp/esp-idf/components/log /home/sharon/dev/ESP32S3/ILI9341/managed_components/lvgl__lvgl /home/sharon/esp/esp-idf/components/lwip /home/sharon/dev/ESP32S3/ILI9341/main /home/sharon/esp/esp-idf/components/mbedtls /home/sharon/esp/esp-idf/components/mqtt /home/sharon/esp/esp-idf/components/newlib /home/sharon/esp/esp-idf/components/nvs_flash /home/sharon/esp/esp-idf/components/nvs_sec_provider /home/sharon/esp/esp-idf/components/openthread /home/sharon/esp/esp-idf/components/partition_table /home/sharon/esp/esp-idf/components/perfmon /home/sharon/esp/esp-idf/components/protobuf-c /home/sharon/esp/esp-idf/components/protocomm /home/sharon/esp/esp-idf/components/pthread /home/sharon/esp/esp-idf/components/rt /home/sharon/esp/esp-idf/components/sdmmc /home/sharon/esp/esp-idf/components/soc /home/sharon/esp/esp-idf/components/spi_flash /home/sharon/esp/esp-idf/components/spiffs /home/sharon/esp/esp-idf/components/tcp_transport /home/sharon/esp/esp-idf/components/touch_element /home/sharon/esp/esp-idf/components/ulp /home/sharon/esp/esp-idf/components/unity /home/sharon/esp/esp-idf/components/usb /home/sharon/esp/esp-idf/components/vfs /home/sharon/esp/esp-idf/components/wear_levelling /home/sharon/esp/esp-idf/components/wifi_provisioning /home/sharon/esp/esp-idf/components/wpa_supplicant /home/sharon/esp/esp-idf/components/xtensa
+-- Configuring done (9.8s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/sharon/dev/ESP32S3/ILI9341/build
+[1/6] cd /home/sharon/dev/ESP32S3/ILI9341/build/esp-idf/esptool_py && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/sharon/dev/ESP32S3/ILI9341/build/partition_table/partition-table.bin /home/sharon/dev/ESP32S3/ILI9341/build/internet_radio.bin
+internet_radio.bin binary size 0x1e1920 bytes. Smallest app partition is 0x200000 bytes. 0x1e6e0 bytes (6%) free.
+[2/6] cd /home/sharon/dev/ESP32S3/ILI9341/build && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/spiffs/spiffsgen.py 0x1f0000 /home/sharon/dev/ESP32S3/ILI9341/spiffs_data /home/sharon/dev/ESP32S3/ILI9341/build/spiffs.bin --page-size=256 --obj-name-len=32 --meta-len=4 --use-magic --use-magic-len
+[3/6] Performing build step for 'bootloader'
+[1/1] cd /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/esp-idf/esptool_py && /home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/sharon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/sharon/dev/ESP32S3/ILI9341/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[4/6] No install step for 'bootloader'
+[5/6] Completed 'bootloader'
+[5/6] cd /home/sharon/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/sharon/esp/esp-idf -D "SERIAL_TOOL=/home/sharon/.espressif/python_env/idf5.5_py3.12_env/bin/python;;/home/sharon/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/sharon/dev/ESP32S3/ILI9341/build -P /home/sharon/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x10000 internet_radio.bin 0x8000 partition_table/partition-table.bin 0x210000 spiffs.bin
+esptool.py v4.11.0
+Serial port /dev/ttyACM0
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 10:20:ba:44:4f:38
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x001f1fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00210000 to 0x003fffff...
+SHA digest in image updated
+Compressed 21056 bytes to 13389...
+Writing at 0x00000000... (100 %)
+Wrote 21056 bytes (13389 compressed) at 0x00000000 in 0.7 seconds (effective 232.3 kbit/s)...
+Hash of data verified.
+Compressed 1972512 bytes to 1291054...
+Writing at 0x00010000... (1 %)
+Writing at 0x0001b68a... (2 %)
+Writing at 0x00028a8c... (3 %)
+Writing at 0x0003330c... (5 %)
+Writing at 0x0003818f... (6 %)
+Writing at 0x0003d6a4... (7 %)
+Writing at 0x00042030... (8 %)
+Writing at 0x00047985... (10 %)
+Writing at 0x0004c058... (11 %)
+Writing at 0x000534d7... (12 %)
+Writing at 0x00057601... (13 %)
+Writing at 0x0005b7d0... (15 %)
+Writing at 0x00060cdc... (16 %)
+Writing at 0x00068b49... (17 %)
+Writing at 0x00071ecd... (18 %)
+Writing at 0x0007b029... (20 %)
+Writing at 0x00080e55... (21 %)
+Writing at 0x000871a3... (22 %)
+Writing at 0x0008d665... (24 %)
+Writing at 0x0009331d... (25 %)
+Writing at 0x00099102... (26 %)
+Writing at 0x0009eb41... (27 %)
+Writing at 0x000a41b9... (29 %)
+Writing at 0x000a9b18... (30 %)
+Writing at 0x000af037... (31 %)
+Writing at 0x000b4b12... (32 %)
+Writing at 0x000b9e61... (34 %)
+Writing at 0x000bf5f3... (35 %)
+Writing at 0x000c4f44... (36 %)
+Writing at 0x000caf15... (37 %)
+Writing at 0x000d0047... (39 %)
+Writing at 0x000d6074... (40 %)
+Writing at 0x000dbc8a... (41 %)
+Writing at 0x000e1f73... (43 %)
+Writing at 0x000e79e9... (44 %)
+Writing at 0x000ecc37... (45 %)
+Writing at 0x000f2579... (46 %)
+Writing at 0x000f7966... (48 %)
+Writing at 0x000fd8a6... (49 %)
+Writing at 0x0010375f... (50 %)
+Writing at 0x0010948c... (51 %)
+Writing at 0x0010f660... (53 %)
+Writing at 0x00115571... (54 %)
+Writing at 0x0011b6d5... (55 %)
+Writing at 0x00121543... (56 %)
+Writing at 0x0012783d... (58 %)
+Writing at 0x0012d698... (59 %)
+Writing at 0x0013381d... (60 %)
+Writing at 0x001399a5... (62 %)
+Writing at 0x0013f807... (63 %)
+Writing at 0x00145270... (64 %)
+Writing at 0x0014b0cc... (65 %)
+Writing at 0x00150ecc... (67 %)
+Writing at 0x00157086... (68 %)
+Writing at 0x0015cf23... (69 %)
+Writing at 0x00162c66... (70 %)
+Writing at 0x001688a4... (72 %)
+Writing at 0x0016e974... (73 %)
+Writing at 0x001745a1... (74 %)
+Writing at 0x0017a7bf... (75 %)
+Writing at 0x0018070e... (77 %)
+Writing at 0x001864c4... (78 %)
+Writing at 0x0018b892... (79 %)
+Writing at 0x0019085c... (81 %)
+Writing at 0x0019605a... (82 %)
+Writing at 0x0019b80c... (83 %)
+Writing at 0x001a0d65... (84 %)
+Writing at 0x001a6125... (86 %)
+Writing at 0x001ab745... (87 %)
+Writing at 0x001b1b23... (88 %)
+Writing at 0x001b72b0... (89 %)
+Writing at 0x001bc9ac... (91 %)
+Writing at 0x001c30a6... (92 %)
+Writing at 0x001cdd47... (93 %)
+Writing at 0x001d4182... (94 %)
+Writing at 0x001da701... (96 %)
+Writing at 0x001e0cc0... (97 %)
+Writing at 0x001e7321... (98 %)
+Writing at 0x001ecc6c... (100 %)
+Wrote 1972512 bytes (1291054 compressed) at 0x00010000 in 28.8 seconds (effective 547.2 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 120...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (120 compressed) at 0x00008000 in 0.1 seconds (effective 350.1 kbit/s)...
+Hash of data verified.
+Compressed 2031616 bytes to 4669...
+Writing at 0x00210000... (100 %)
+Wrote 2031616 bytes (4669 compressed) at 0x00210000 in 9.7 seconds (effective 1671.7 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

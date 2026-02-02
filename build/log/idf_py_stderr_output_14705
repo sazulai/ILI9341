@@ -1,0 +1,2 @@
+Command: ninja all
+info: Choice ESPTOOLPY_FLASHSIZE has multiple active selections. The last one will be used: ESPTOOLPY_FLASHSIZE_16MB .
